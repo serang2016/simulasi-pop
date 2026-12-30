@@ -1,0 +1,3296 @@
+{
+ "versi": 1,
+ "config": {
+  "PG_PER_MODUL": 5,
+  "PG_MENIT": 60,
+  "ES_JUMLAH": 5,
+  "ES_MENIT": 30,
+  "ES_POP2023": 2,
+  "IV_TENGAH": 3,
+  "BOBOT": {
+   "pg": 0.5,
+   "es": 0.3,
+   "iv": 0.2
+  },
+  "LULUS": 70,
+  "PENYELENGGARA": "Sistem Simulasi Ujian POP"
+ },
+ "mods": [
+  {
+   "name": "Peraturan Keselamatan Pertambangan",
+   "short": "Peraturan KP"
+  },
+  {
+   "name": "Tugas & Tanggung Jawab Pengawas Operasional",
+   "short": "Tugas & TJ Pengawas"
+  },
+  {
+   "name": "Pertemuan K3 Terencana",
+   "short": "Pertemuan K3"
+  },
+  {
+   "name": "Investigasi Kecelakaan",
+   "short": "Investigasi"
+  },
+  {
+   "name": "Identifikasi Bahaya & Pengendalian Risiko",
+   "short": "IBPR"
+  },
+  {
+   "name": "Perlindungan Lingkungan Pertambangan",
+   "short": "Lingkungan"
+  },
+  {
+   "name": "Teknik Inspeksi K3",
+   "short": "Inspeksi"
+  },
+  {
+   "name": "Analisis Keselamatan Pekerjaan (JSA)",
+   "short": "JSA"
+  }
+ ],
+ "pg": [
+  {
+   "id": "pg1",
+   "m": 0,
+   "q": "Undang-undang yang mengatur keselamatan kerja secara umum, termasuk di bidang pertambangan, adalah…",
+   "a": "UU No. 1 Tahun 1970",
+   "w": [
+    "UU No. 13 Tahun 2003",
+    "UU No. 32 Tahun 2009",
+    "UU No. 3 Tahun 2020"
+   ],
+   "e": "UU 1/1970 tentang Keselamatan Kerja berlaku umum untuk semua tempat kerja, termasuk pertambangan."
+  },
+  {
+   "id": "pg2",
+   "m": 0,
+   "q": "UU No. 3 Tahun 2020 mengatur tentang…",
+   "a": "Perubahan atas UU No. 4 Tahun 2009 tentang Pertambangan Mineral dan Batubara",
+   "w": [
+    "Ketenagakerjaan",
+    "Perlindungan dan Pengelolaan Lingkungan Hidup",
+    "Penerapan Sistem Manajemen K3"
+   ],
+   "e": "UU 3/2020 adalah perubahan UU Minerba. Kewajiban K3 pemegang IUP/IUPK diatur di Pasal 96."
+  },
+  {
+   "id": "pg3",
+   "m": 0,
+   "q": "Peraturan yang mengatur Pelaksanaan Kaidah Pertambangan yang Baik dan Pengawasan Pertambangan Minerba adalah…",
+   "a": "Permen ESDM No. 26 Tahun 2018",
+   "w": [
+    "PP No. 50 Tahun 2012",
+    "PP No. 19 Tahun 1973",
+    "Perkapolri No. 17 Tahun 2017"
+   ],
+   "e": "Pedoman teknis pelaksanaannya dijabarkan dalam Kepmen ESDM 1827 K/30/MEM/2018."
+  },
+  {
+   "id": "pg4",
+   "m": 0,
+   "q": "Kepmen ESDM No. 1827 K/30/MEM/2018 berisi tentang…",
+   "a": "Pedoman Pelaksanaan Kaidah Teknik Pertambangan yang Baik",
+   "w": [
+    "Perizinan bahan peledak komersial",
+    "Baku mutu air limbah",
+    "Penetapan wilayah pertambangan"
+   ],
+   "e": "Kepmen 1827 memuat pedoman SMKP, pengesahan KTT/PJO/pengawas, kecelakaan tambang, jalan tambang, dan lain-lain."
+  },
+  {
+   "id": "pg5",
+   "m": 0,
+   "q": "PP No. 50 Tahun 2012 mengatur tentang…",
+   "a": "Penerapan Sistem Manajemen Keselamatan dan Kesehatan Kerja (SMK3)",
+   "w": [
+    "Reklamasi dan pascatambang",
+    "Pembinaan dan pengawasan usaha pertambangan minerba",
+    "Pengaturan dan pengawasan keselamatan kerja di bidang pertambangan"
+   ],
+   "e": "PP 55/2010 = pembinaan & pengawasan; PP 19/1973 = pengaturan & pengawasan K2 pertambangan."
+  },
+  {
+   "id": "pg6",
+   "m": 0,
+   "q": "Peraturan tentang perizinan, pengamanan, pengawasan, dan pengendalian bahan peledak komersial adalah…",
+   "a": "Perkapolri No. 17 Tahun 2017",
+   "w": [
+    "PP No. 55 Tahun 2010",
+    "Permen ESDM No. 26 Tahun 2018",
+    "UU No. 13 Tahun 2003"
+   ],
+   "e": ""
+  },
+  {
+   "id": "pg7",
+   "m": 0,
+   "q": "Kepala Teknik Tambang (KTT) yang ditunjuk pemegang IUP/IUPK wajib mendapat pengesahan dari…",
+   "a": "Kepala Inspektur Tambang (KaIT)",
+   "w": [
+    "Inspektur Tambang (IT)",
+    "Bupati setempat",
+    "Direktur Utama perusahaan"
+   ],
+   "e": "KTT dan PTL disahkan KaIT sebelum kegiatan usaha dimulai."
+  },
+  {
+   "id": "pg8",
+   "m": 0,
+   "q": "Penanggung Jawab Operasional (PJO) pada perusahaan pemegang IUJP (kontraktor) disahkan oleh…",
+   "a": "KTT",
+   "w": [
+    "KaIT",
+    "Inspektur Tambang",
+    "Dinas Tenaga Kerja"
+   ],
+   "e": "PJO adalah pemimpin tertinggi kontraktor di lapangan; pengesahannya oleh KTT pemilik IUP."
+  },
+  {
+   "id": "pg9",
+   "m": 0,
+   "q": "Pemimpin tertinggi di lapangan pada kegiatan pengolahan dan/atau pemurnian disebut…",
+   "a": "Penanggung Jawab Teknik dan Lingkungan (PTL)",
+   "w": [
+    "Kepala Tambang Bawah Tanah (KTBT)",
+    "Penanggung Jawab Operasional (PJO)",
+    "Pengawas Teknik"
+   ],
+   "e": ""
+  },
+  {
+   "id": "pg10",
+   "m": 0,
+   "q": "Berikut adalah kewenangan Inspektur Tambang, KECUALI…",
+   "a": "Menerbitkan Izin Usaha Pertambangan (IUP)",
+   "w": [
+    "Memasuki tempat kegiatan usaha pertambangan setiap saat",
+    "Menghentikan sementara sebagian atau seluruh kegiatan pertambangan",
+    "Mengusulkan penghentian sementara menjadi penghentian tetap kepada KaIT"
+   ],
+   "e": ""
+  },
+  {
+   "id": "pg11",
+   "m": 0,
+   "q": "Sistem Manajemen Keselamatan Pertambangan (SMKP) Minerba terdiri dari … elemen.",
+   "a": "7",
+   "w": [
+    "5",
+    "10",
+    "12"
+   ],
+   "e": "Kebijakan; Perencanaan; Organisasi & Personel; Implementasi; Pemantauan, Evaluasi & Tindak Lanjut; Dokumentasi; Tinjauan Manajemen & Peningkatan Kinerja."
+  },
+  {
+   "id": "pg12",
+   "m": 0,
+   "q": "Audit internal SMKP wajib dilaksanakan paling sedikit…",
+   "a": "1 kali dalam setahun",
+   "w": [
+    "1 kali dalam sebulan",
+    "2 kali dalam setahun",
+    "1 kali dalam 3 tahun"
+   ],
+   "e": "Audit eksternal dilakukan atas permintaan KaIT oleh lembaga audit independen terakreditasi."
+  },
+  {
+   "id": "pg13",
+   "m": 0,
+   "q": "Penyelidikan kecelakaan dan kejadian berbahaya oleh KTT/PTL dilakukan dalam waktu tidak lebih dari…",
+   "a": "2 × 24 jam",
+   "w": [
+    "1 × 24 jam",
+    "3 × 24 jam",
+    "7 hari kerja"
+   ],
+   "e": ""
+  },
+  {
+   "id": "pg14",
+   "m": 0,
+   "q": "Kejadian yang wajib SEGERA diberitahukan KTT kepada KaIT adalah…",
+   "a": "Kecelakaan berakibat cidera berat atau mati, serta kejadian berbahaya",
+   "w": [
+    "Hanya kecelakaan berakibat mati",
+    "Semua near miss di area kerja",
+    "Kecelakaan berakibat cidera ringan saja"
+   ],
+   "e": "Kecelakaan cidera berat/mati dan kejadian berbahaya harus segera dilaporkan, lalu diselidiki."
+  },
+  {
+   "id": "pg15",
+   "m": 0,
+   "q": "Kecelakaan yang menyebabkan pekerja tidak mampu melakukan tugas semula lebih dari 1 hari tetapi kurang dari 3 minggu (termasuk hari Minggu dan libur) digolongkan…",
+   "a": "Cidera ringan",
+   "w": [
+    "Cidera berat",
+    "Kejadian berbahaya",
+    "Near miss"
+   ],
+   "e": ""
+  },
+  {
+   "id": "pg16",
+   "m": 0,
+   "q": "Seorang helper mengalami persendian bahu lepas (dislokasi) yang belum pernah terjadi sebelumnya, tetapi dokter menyatakan ia dapat bekerja kembali setelah 10 hari. Cidera ini digolongkan…",
+   "a": "Cidera berat",
+   "w": [
+    "Cidera ringan",
+    "Bukan kecelakaan tambang",
+    "Kejadian berbahaya"
+   ],
+   "e": "Persendian lepas, retak tulang, pendarahan dalam, dan pingsan kurang oksigen tergolong cidera berat TANPA melihat lamanya tidak bekerja."
+  },
+  {
+   "id": "pg17",
+   "m": 0,
+   "q": "Dalam setahun sebuah tambang mencatat 5 korban kecelakaan dengan total 2.500.000 jam kerja orang. Nilai Frequency Rate (FR)-nya adalah…",
+   "a": "2",
+   "w": [
+    "0,2",
+    "20",
+    "12,5"
+   ],
+   "e": "FR = (jumlah korban ÷ jumlah jam kerja) × 1.000.000 = 5 ÷ 2.500.000 × 1.000.000 = 2."
+  },
+  {
+   "id": "pg18",
+   "m": 0,
+   "q": "Sebuah kontraktor mencatat 1.200.000 jam kerja orang dalam setahun dengan 48 hari kerja hilang akibat kecelakaan. Nilai Severity Rate (SR)-nya adalah…",
+   "a": "40",
+   "w": [
+    "4",
+    "400",
+    "0,04"
+   ],
+   "e": "SR = (jumlah hari hilang ÷ jumlah jam kerja) × 1.000.000 = 48 ÷ 1.200.000 × 1.000.000 = 40."
+  },
+  {
+   "id": "pg19",
+   "m": 0,
+   "q": "Berikut yang BUKAN kriteria kecelakaan tambang adalah…",
+   "a": "Terjadi di luar jam kerja korban dan di luar wilayah proyek",
+   "w": [
+    "Benar-benar terjadi",
+    "Mengakibatkan cidera pekerja tambang atau orang yang diberi izin KTT/PTL",
+    "Akibat kegiatan usaha pertambangan"
+   ],
+   "e": "5 kriteria: benar terjadi, cidera pekerja/orang berizin, akibat kegiatan usaha, pada jam kerja, di wilayah kegiatan/proyek."
+  },
+  {
+   "id": "pg20",
+   "m": 0,
+   "q": "Seorang penjual makanan masuk ke area pit tanpa izin KTT lalu tertimpa batu jatuh. Kejadian ini…",
+   "a": "Bukan kecelakaan tambang karena korban bukan pekerja tambang atau orang yang diberi izin KTT",
+   "w": [
+    "Kecelakaan tambang kategori berat",
+    "Kecelakaan tambang karena terjadi di wilayah IUP",
+    "Kejadian berbahaya yang tidak perlu dicatat"
+   ],
+   "e": "Tetap wajib ditangani dan dievaluasi (pengendalian akses), tetapi tidak memenuhi kriteria ke-2 kecelakaan tambang."
+  },
+  {
+   "id": "pg21",
+   "m": 0,
+   "q": "Kejadian yang dapat membahayakan jiwa atau terhalangnya produksi disebut…",
+   "a": "Kejadian berbahaya",
+   "w": [
+    "Kecelakaan tambang",
+    "Penyakit akibat kerja",
+    "Cidera ringan"
+   ],
+   "e": ""
+  },
+  {
+   "id": "pg22",
+   "m": 0,
+   "q": "Buku Tambang disahkan oleh … dan disimpan di kantor …",
+   "a": "Inspektur Tambang; KTT (duplikat di kantor KaIT)",
+   "w": [
+    "KTT; Inspektur Tambang",
+    "KaIT; Dinas ESDM Provinsi",
+    "Direktur; kantor pusat perusahaan"
+   ],
+   "e": "Buku Tambang berisi perintah, larangan, dan petunjuk IT beserta catatan pelaksanaannya."
+  },
+  {
+   "id": "pg23",
+   "m": 0,
+   "q": "Pihak yang berwenang menerbitkan Surat Izin Mengemudi Perusahaan (SIMPER) di area tambang adalah…",
+   "a": "Kepala Teknik Tambang",
+   "w": [
+    "Polisi lalu lintas setempat",
+    "Kepala Bagian K3",
+    "Inspektur Tambang"
+   ],
+   "e": "Hanya karyawan yang memiliki SIMPER/izin dari KTT yang boleh mengemudikan kendaraan di tambang."
+  },
+  {
+   "id": "pg24",
+   "m": 0,
+   "q": "Berikut adalah hak pekerja tambang, KECUALI…",
+   "a": "Menolak semua perintah atasan tanpa alasan",
+   "w": [
+    "Mendapatkan pemeriksaan kesehatan yang menjadi kewajiban perusahaan",
+    "Mendapatkan pendidikan dan pelatihan yang memadai",
+    "Menyatakan keberatan bekerja bila persyaratan K3 tidak dipenuhi"
+   ],
+   "e": ""
+  },
+  {
+   "id": "pg25",
+   "m": 0,
+   "q": "Berikut adalah kewajiban pekerja tambang, KECUALI…",
+   "a": "Memodifikasi alat pengaman mesin agar pekerjaan lebih cepat",
+   "w": [
+    "Mematuhi peraturan K3",
+    "Menggunakan dan merawat APD dengan benar",
+    "Melaporkan setiap kecelakaan atau cidera akibat pekerjaan"
+   ],
+   "e": "Kewajiban lain: bekerja sesuai instruksi kerja aman, menjaga keselamatan diri & orang lain, memberi keterangan benar kepada IT/KTT."
+  },
+  {
+   "id": "pg26",
+   "m": 0,
+   "q": "Izin kerja panas (hot work permit) untuk pengelasan di tempat yang dapat menimbulkan kebakaran diberikan KTT/orang yang ditunjuk dan berlaku…",
+   "a": "Pada hari diterbitkan",
+   "w": [
+    "Selama 1 minggu",
+    "Selama 1 bulan",
+    "Sampai pekerjaan selesai berapa pun lamanya"
+   ],
+   "e": "Pekerjaannya juga harus mendapat pengawasan intensif."
+  },
+  {
+   "id": "pg27",
+   "m": 0,
+   "q": "Tiga unsur dalam teori segitiga api adalah…",
+   "a": "Panas, bahan (material) mudah terbakar, dan oksigen",
+   "w": [
+    "Panas, air, dan oksigen",
+    "Bahan bakar, nitrogen, dan listrik",
+    "Asap, api, dan oksigen"
+   ],
+   "e": "Kebakaran dicegah/dipadamkan dengan memutus salah satu unsur."
+  },
+  {
+   "id": "pg28",
+   "m": 0,
+   "q": "Kebakaran akibat tumpahan solar di workshop termasuk kebakaran kelas…",
+   "a": "B",
+   "w": [
+    "A",
+    "C",
+    "D"
+   ],
+   "e": "A = padat (kayu, kertas, karet); B = cair & gas (solar, oli, cat); C = listrik bertegangan; D = logam."
+  },
+  {
+   "id": "pg29",
+   "m": 0,
+   "q": "Terjadi kebakaran pada panel listrik yang masih bertegangan. Media pemadam yang TIDAK boleh digunakan adalah…",
+   "a": "Air",
+   "w": [
+    "APAR CO₂",
+    "APAR serbuk kimia kering (dry chemical powder)",
+    "Memutus aliran listrik lalu memadamkan dengan APAR yang sesuai"
+   ],
+   "e": "Air menghantarkan listrik dan dapat menyebabkan pemadam tersengat."
+  },
+  {
+   "id": "pg30",
+   "m": 0,
+   "q": "Detektor kebakaran yang bekerja dengan menangkap radiasi nyala api (inframerah/ultraviolet) adalah…",
+   "a": "Flame detector",
+   "w": [
+    "Heat detector",
+    "Smoke detector",
+    "Gas detector"
+   ],
+   "e": ""
+  },
+  {
+   "id": "pg31",
+   "m": 0,
+   "q": "Diklat K3 yang wajib diadakan KTT meliputi berikut ini, KECUALI…",
+   "a": "Diklat kepemimpinan direksi",
+   "w": [
+    "Diklat pekerja baru",
+    "Diklat penyegaran",
+    "Diklat pekerja tugas baru"
+   ],
+   "e": "Diklat wajib: pekerja baru, tugas baru, menghadapi bahaya, penyegaran, dan diklat lainnya."
+  },
+  {
+   "id": "pg32",
+   "m": 0,
+   "q": "Tugas Bagian K3 pertambangan antara lain berikut ini, KECUALI…",
+   "a": "Mengesahkan pengangkatan KTT",
+   "w": [
+    "Mengumpulkan data dan menganalisis kecelakaan",
+    "Membentuk dan melatih tim penyelamat tambang (mine rescue)",
+    "Menyusun statistik kecelakaan"
+   ],
+   "e": "Pengesahan KTT adalah kewenangan KaIT."
+  },
+  {
+   "id": "pg33",
+   "m": 0,
+   "q": "Keselamatan Pertambangan terdiri atas…",
+   "a": "K3 Pertambangan dan Keselamatan Operasi (KO) Pertambangan",
+   "w": [
+    "K3 Pertambangan dan Perlindungan Lingkungan",
+    "Keselamatan Operasi dan Konservasi Mineral",
+    "K3 Pertambangan dan Pengamanan Aset"
+   ],
+   "e": ""
+  },
+  {
+   "id": "pg34",
+   "m": 0,
+   "q": "Berikut yang termasuk ruang lingkup Keselamatan Operasi (KO) Pertambangan adalah…",
+   "a": "Sistem dan pelaksanaan pemeliharaan sarana, prasarana, instalasi dan peralatan",
+   "w": [
+    "Pengelolaan makan, minum dan gizi pekerja",
+    "Higiene dan sanitasi",
+    "Pengelolaan ergonomi"
+   ],
+   "e": "Gizi, higiene, dan ergonomi termasuk Kesehatan Kerja (bagian K3)."
+  },
+  {
+   "id": "pg35",
+   "m": 0,
+   "q": "Tenaga kerja asing (TKA) yang dinyatakan kompeten sebagai Pengawas Operasional wajib memiliki UKBI dengan predikat minimal…",
+   "a": "Madya",
+   "w": [
+    "Unggul",
+    "Semenjana",
+    "Istimewa"
+   ],
+   "e": ""
+  },
+  {
+   "id": "pg36",
+   "m": 1,
+   "q": "Pengawas Operasional disebut First Line Supervisor karena…",
+   "a": "Menjadi penghubung antara manajemen dengan pekerja di lapangan",
+   "w": [
+    "Menjadi pimpinan tertinggi di lapangan",
+    "Bertanggung jawab langsung kepada KaIT",
+    "Bertugas menerbitkan izin usaha"
+   ],
+   "e": ""
+  },
+  {
+   "id": "pg37",
+   "m": 1,
+   "q": "Pengawas Operasional bertanggung jawab atas keselamatan dan kesehatan semua pekerja bawahannya kepada…",
+   "a": "KTT/PTL",
+   "w": [
+    "Inspektur Tambang",
+    "KaIT",
+    "Manajer HRD"
+   ],
+   "e": ""
+  },
+  {
+   "id": "pg38",
+   "m": 1,
+   "q": "Berikut adalah tugas Pengawas Operasional menurut Kepmen 1827, KECUALI…",
+   "a": "Mengesahkan pengangkatan PJO kontraktor",
+   "w": [
+    "Melaksanakan inspeksi, pemeriksaan dan pengujian",
+    "Membuat dan menandatangani laporan pemeriksaan, inspeksi dan pengujian",
+    "Bertanggung jawab atas keselamatan, kesehatan dan kesejahteraan orang yang ditugaskan kepadanya"
+   ],
+   "e": "Pengesahan PJO adalah kewenangan KTT."
+  },
+  {
+   "id": "pg39",
+   "m": 1,
+   "q": "Merencanakan dan menekankan dilaksanakannya jadwal pemeliharaan sarana, prasarana, instalasi dan peralatan merupakan tugas…",
+   "a": "Pengawas Teknik",
+   "w": [
+    "Pengawas Operasional",
+    "Inspektur Tambang",
+    "Komite K3"
+   ],
+   "e": ""
+  },
+  {
+   "id": "pg40",
+   "m": 1,
+   "q": "Pengawas Teknik wajib melaksanakan pemeriksaan dan pengujian peralatan pertambangan…",
+   "a": "Sebelum digunakan, setelah dipasang kembali, dan/atau setelah diperbaiki",
+   "w": [
+    "Hanya setelah terjadi kecelakaan",
+    "Hanya saat ada inspeksi dari IT",
+    "Satu kali dalam setahun"
+   ],
+   "e": ""
+  },
+  {
+   "id": "pg41",
+   "m": 1,
+   "q": "Dalam pengelolaan K3 yang benar, pihak yang PALING bertanggung jawab terhadap keselamatan pekerja pada suatu area kerja adalah…",
+   "a": "Pengawas pada area tersebut",
+   "w": [
+    "Manajer K3",
+    "Kepala Teknik Tambang saja",
+    "Petugas safety yang berpatroli"
+   ],
+   "e": "Pengawas langsung paling mengenal pekerja, pekerjaan, dan kondisi area sehingga paling bertanggung jawab di lapangan."
+  },
+  {
+   "id": "pg42",
+   "m": 1,
+   "q": "Kewajiban yang telah dirinci sehingga dapat dihitung (tangible) dan kinerjanya dapat dinilai/diaudit disebut…",
+   "a": "Akuntabilitas (accountability)",
+   "w": [
+    "Tanggung jawab umum (responsibility)",
+    "Wewenang",
+    "Delegasi"
+   ],
+   "e": "Tanggung jawab = kewajiban yang belum terinci; akuntabilitas = kewajiban yang sudah dirinci & terukur."
+  },
+  {
+   "id": "pg43",
+   "m": 1,
+   "q": "Salah satu langkah agar pekerjaan pengawas menjadi accountable (terukur) adalah…",
+   "a": "Merinci pekerjaan pengawasan, jadwal, dan waktu pelaksanaannya",
+   "w": [
+    "Melaporkan kecelakaan setelah terjadi",
+    "Memotivasi bawahan secara lisan",
+    "Menyerahkan pengawasan kepada bagian K3"
+   ],
+   "e": "Langkah lain: buat checklist, tentukan area, penanggung jawab, standar evaluasi, laporan & arsip."
+  },
+  {
+   "id": "pg44",
+   "m": 1,
+   "q": "Tujuan program pertanggunggugatan K3 (safety accountability) adalah…",
+   "a": "Membuat pelaksanaan kegiatan K3 dapat diukur dan dihitung",
+   "w": [
+    "Menentukan siapa yang mendapat bonus tahunan",
+    "Sekadar memenuhi persyaratan peraturan",
+    "Mengalihkan tanggung jawab K3 kepada manajemen"
+   ],
+   "e": ""
+  },
+  {
+   "id": "pg45",
+   "m": 1,
+   "q": "Kelemahan dalam penetapan tanggung jawab yang PALING BURUK adalah…",
+   "a": "Tidak terinci dengan jelas",
+   "w": [
+    "Jelas tetapi tidak bertanggung jawab",
+    "Jelas tetapi hanya kuantitatif",
+    "Tidak ada evaluasi dan sanksi"
+   ],
+   "e": ""
+  },
+  {
+   "id": "pg46",
+   "m": 1,
+   "q": "Lembar checklist pemeriksaan safety harian yang telah diisi pengawas selanjutnya…",
+   "a": "Diperiksa dan ditandatangani atasan, lalu diarsipkan departemen",
+   "w": [
+    "Dibuang setelah shift selesai",
+    "Dikirim langsung ke Inspektur Tambang",
+    "Disimpan oleh pekerja"
+   ],
+   "e": "Pemeriksaan dilakukan setiap awal gilir kerja: jalan masuk, peralatan, area kerja, pemahaman SOP, KTA/TTA."
+  },
+  {
+   "id": "pg47",
+   "m": 1,
+   "q": "Tiga unsur yang harus dimiliki agar pengawas kompeten adalah…",
+   "a": "Pengetahuan, kemampuan, dan kemauan",
+   "w": [
+    "Jabatan, gaji, dan fasilitas",
+    "Pengalaman, umur, dan ijazah",
+    "Sertifikat, kendaraan, dan radio"
+   ],
+   "e": ""
+  },
+  {
+   "id": "pg48",
+   "m": 1,
+   "q": "Tiga orientasi kepemimpinan pengawas adalah…",
+   "a": "Production oriented, employee oriented, safety oriented",
+   "w": [
+    "Profit oriented, market oriented, customer oriented",
+    "Time oriented, cost oriented, quality oriented",
+    "Task oriented, leader oriented, money oriented"
+   ],
+   "e": ""
+  },
+  {
+   "id": "pg49",
+   "m": 1,
+   "q": "Filosofi K3 yang benar menurut materi adalah…",
+   "a": "Safety yang utama, safety pendukung utama produksi, produksi adalah profit",
+   "w": [
+    "Produksi yang utama, safety bila ada waktu",
+    "Profit yang utama, safety dan produksi menyusul",
+    "Safety hanya tanggung jawab departemen K3"
+   ],
+   "e": ""
+  },
+  {
+   "id": "pg50",
+   "m": 1,
+   "q": "Yang dimaksud prinsip K3 bagi pekerja adalah…",
+   "a": "Mengenal dan memahami pekerjaan, mengetahui potensi bahayanya, dan mampu mengendalikannya",
+   "w": [
+    "Selalu bekerja dengan APD saja",
+    "Bekerja cepat agar target tercapai",
+    "Menyerahkan urusan keselamatan kepada bagian K3"
+   ],
+   "e": ""
+  },
+  {
+   "id": "pg51",
+   "m": 1,
+   "q": "Bila Anda sebagai pengawas menemukan seseorang melakukan tindakan tidak aman, yang PERTAMA kali dilakukan adalah…",
+   "a": "Menghentikan tindakan tersebut dengan segera",
+   "w": [
+    "Melaporkan kepada pengawasnya",
+    "Melaporkan kepada bagian K3",
+    "Cukup mencatat dalam kartu pengamatan"
+   ],
+   "e": "Hentikan dulu agar tidak terjadi kecelakaan, baru lakukan coaching dan cari penyebabnya."
+  },
+  {
+   "id": "pg52",
+   "m": 1,
+   "q": "Pekerja kontraktor baru tiba di area Anda dan langsung diminta bekerja. Tindakan yang tepat sebagai pengawas adalah…",
+   "a": "Memastikan ia sudah mengikuti induksi/diklat pekerja baru dan memahami bahaya serta SOP sebelum bekerja",
+   "w": [
+    "Membiarkannya bekerja karena sudah berpengalaman di tempat lain",
+    "Menyerahkan sepenuhnya kepada pengawas kontraktor",
+    "Memberi APD lalu langsung menugaskan"
+   ],
+   "e": ""
+  },
+  {
+   "id": "pg53",
+   "m": 1,
+   "q": "Upaya pengawas dalam memberikan pedoman kerja yang aman kepada bawahan dilakukan dengan…",
+   "a": "Menyediakan SOP/JSA serta peralatan dan perlengkapan K3",
+   "w": [
+    "Memberikan bonus produksi",
+    "Menambah jam lembur",
+    "Mengurangi jumlah pekerja"
+   ],
+   "e": ""
+  },
+  {
+   "id": "pg54",
+   "m": 1,
+   "q": "Pengawas berperan penting dalam K3 karena alasan berikut, KECUALI…",
+   "a": "Jarang berada di tempat kerja sehingga lebih objektif",
+   "w": [
+    "Selalu berada di tempat kerja dan mengetahui kondisi lapangan",
+    "Memiliki kesempatan langsung memperbaiki TTA dan KTA",
+    "Mengetahui kasus kecelakaan dan kejadian berbahaya sebelumnya"
+   ],
+   "e": ""
+  },
+  {
+   "id": "pg55",
+   "m": 1,
+   "q": "Pekerja yang gugup, cepat marah, dan kurang koordinasi merupakan faktor penyebab kecelakaan dari segi…",
+   "a": "Mental pekerja",
+   "w": [
+    "Kondisi fisik",
+    "Tuntutan safety",
+    "Lingkungan kerja"
+   ],
+   "e": "Kondisi fisik: letih, penglihatan/pendengaran kurang. Tuntutan safety: instruksi kurang, bagian berbahaya tidak terlindung."
+  },
+  {
+   "id": "pg56",
+   "m": 2,
+   "q": "Tiga jenis pertemuan K3 terencana adalah…",
+   "a": "Safety talk, safety meeting, dan safety committee meeting",
+   "w": [
+    "Rapat direksi, RUPS, dan rapat anggaran",
+    "Briefing produksi, rapat bonus, dan evaluasi tahunan",
+    "Toolbox, training, dan audit"
+   ],
+   "e": ""
+  },
+  {
+   "id": "pg57",
+   "m": 2,
+   "q": "Pihak yang PALING wajib memberikan safety talk kepada kru kerja Anda adalah…",
+   "a": "Saya sebagai pengawas langsung",
+   "w": [
+    "Bagian keselamatan kerja",
+    "Safety representative",
+    "Kepala Teknik Tambang"
+   ],
+   "e": "Dalam safety talk, pengawas berposisi sebagai pemimpin pertemuan."
+  },
+  {
+   "id": "pg58",
+   "m": 2,
+   "q": "Safety talk sebaiknya dilaksanakan pada…",
+   "a": "Awal gilir kerja, saat kondisi pekerja masih prima dan sebelum pekerjaan dimulai",
+   "w": [
+    "Akhir gilir kerja ketika pekerjaan selesai",
+    "Saat istirahat makan siang",
+    "Hanya setelah terjadi kecelakaan"
+   ],
+   "e": ""
+  },
+  {
+   "id": "pg59",
+   "m": 2,
+   "q": "Tujuan utama melakukan pertemuan kelompok K3 adalah…",
+   "a": "Membangun penyelesaian masalah yang berkaitan dengan K3",
+   "w": [
+    "Sekadar berinteraksi",
+    "Memenuhi kewajiban kehadiran",
+    "Mengisi waktu luang"
+   ],
+   "e": ""
+  },
+  {
+   "id": "pg60",
+   "m": 2,
+   "q": "Hal yang PALING penting dari suatu pertemuan K3 adalah…",
+   "a": "Tindak lanjut hasil/rekomendasi pertemuan",
+   "w": [
+    "Pembicaranya",
+    "Judul rapat",
+    "Banyaknya peserta"
+   ],
+   "e": "Pertemuan tanpa tindak lanjut tidak mengubah apa pun di lapangan."
+  },
+  {
+   "id": "pg61",
+   "m": 2,
+   "q": "Berikut manfaat pertemuan kelompok, KECUALI…",
+   "a": "Mencari siapa yang bersalah atas kecelakaan",
+   "w": [
+    "Menerima informasi lebih cepat",
+    "Membangun iklim kerja sama melalui partisipasi",
+    "Memberi kesempatan pekerja meningkatkan kemampuan"
+   ],
+   "e": ""
+  },
+  {
+   "id": "pg62",
+   "m": 2,
+   "q": "Menurut Magnesen (1983), manusia akan mengingat 90% dari apa yang mereka…",
+   "a": "Katakan dan lakukan",
+   "w": [
+    "Baca",
+    "Dengar",
+    "Lihat dan dengar"
+   ],
+   "e": "10% baca, 20% dengar, 30% lihat, 50% lihat & dengar, 70% katakan, 90% katakan & lakukan."
+  },
+  {
+   "id": "pg63",
+   "m": 2,
+   "q": "Alasan utama pertemuan K3 disarankan menggunakan alat peraga (foto, video, contoh alat) adalah…",
+   "a": "Membantu peserta lebih mudah memahami dan mengingat isi pertemuan",
+   "w": [
+    "Supaya rapat tampak profesional",
+    "Agar pertemuan lebih singkat",
+    "Supaya pembicara tidak perlu menyiapkan materi"
+   ],
+   "e": ""
+  },
+  {
+   "id": "pg64",
+   "m": 2,
+   "q": "Pesan K3 yang disampaikan berantai dari manajer ke foreman lalu ke operator ternyata tidak utuh lagi saat sampai di operator. Ini contoh faktor komunikasi…",
+   "a": "Hilang di jalan",
+   "w": [
+    "Ketertarikan perasaan",
+    "Penggunaan",
+    "Alat bantu"
+   ],
+   "e": "Faktor komunikasi: hilang di jalan, ketertarikan perasaan, penggunaan, alat bantu."
+  },
+  {
+   "id": "pg65",
+   "m": 2,
+   "q": "Kekurangan metode ceramah dalam pertemuan K3 adalah…",
+   "a": "Peserta kurang berpartisipasi aktif sehingga cenderung bosan",
+   "w": [
+    "Waktu pertemuan sulit dikendalikan",
+    "Pembicara tidak dapat menyampaikan materi",
+    "Membutuhkan biaya sangat besar"
+   ],
+   "e": "Kelebihannya: pembicara dapat mengatur dan mengendalikan waktu."
+  },
+  {
+   "id": "pg66",
+   "m": 2,
+   "q": "Saat Anda memimpin safety talk, sebagian besar peserta hanya diam. Langkah terbaik adalah…",
+   "a": "Mengajukan pertanyaan terbuka dan melibatkan peserta dalam diskusi",
+   "w": [
+    "Mempercepat penyampaian agar cepat selesai",
+    "Menegur peserta yang diam di depan umum",
+    "Membubarkan pertemuan"
+   ],
+   "e": ""
+  },
+  {
+   "id": "pg67",
+   "m": 2,
+   "q": "Berikut yang termasuk metode diskusi dalam pertemuan kelompok adalah…",
+   "a": "Metode pro dan kontra",
+   "w": [
+    "Metode ujian tertulis",
+    "Metode inspeksi mendadak",
+    "Metode audit dokumen"
+   ],
+   "e": "Metode: ceramah & diskusi, diskusi & tanya jawab, pro & kontra, kelompok kecil."
+  },
+  {
+   "id": "pg68",
+   "m": 2,
+   "q": "Tahap persiapan pertemuan kelompok meliputi…",
+   "a": "Pemilihan topik, penentuan agenda, dan fasilitas pertemuan",
+   "w": [
+    "Pembukaan, ceramah, dan penutup",
+    "Laporan, analisa, dan tindak lanjut",
+    "Inspeksi, investigasi, dan audit"
+   ],
+   "e": ""
+  },
+  {
+   "id": "pg69",
+   "m": 2,
+   "q": "Topik yang tepat dipilih pengawas untuk pertemuan kelompok adalah berikut ini, KECUALI…",
+   "a": "Topik yang tidak dikuasai pengawas",
+   "w": [
+    "Peraturan yang baru",
+    "Kecelakaan atau insiden yang baru terjadi",
+    "Rekomendasi yang belum selesai dilaksanakan"
+   ],
+   "e": "Pengawas harus memilih topik yang dikuasainya."
+  },
+  {
+   "id": "pg70",
+   "m": 2,
+   "q": "Urutan pelaksanaan pertemuan kelompok yang benar adalah…",
+   "a": "Pembukaan → ceramah dan diskusi → penutup",
+   "w": [
+    "Penutup → diskusi → pembukaan",
+    "Diskusi → pembukaan → laporan",
+    "Laporan → pembukaan → diskusi"
+   ],
+   "e": ""
+  },
+  {
+   "id": "pg71",
+   "m": 2,
+   "q": "Setelah pertemuan selesai, tugas pemimpin rapat adalah berikut ini, KECUALI…",
+   "a": "Membiarkan hasil rapat tanpa catatan",
+   "w": [
+    "Membuat laporan hasil pertemuan dan mendistribusikannya",
+    "Menganalisa pelaksanaan pertemuan",
+    "Menindaklanjuti hasil pertemuan"
+   ],
+   "e": ""
+  },
+  {
+   "id": "pg72",
+   "m": 2,
+   "q": "Berikut adalah alasan rapat K3 terencana dilaksanakan, KECUALI…",
+   "a": "Membahas promosi dan kenaikan gaji karyawan",
+   "w": [
+    "Mengembangkan pemahaman dan kesadaran keselamatan",
+    "Memastikan semua tingkat pengawasan melaksanakan rapat keselamatan",
+    "Catatan rapat dapat dipakai manajemen untuk mengukur kinerja pengawasan"
+   ],
+   "e": ""
+  },
+  {
+   "id": "pg73",
+   "m": 2,
+   "q": "Salah satu fungsi pertemuan kelompok adalah menstimulasi diterimanya…",
+   "a": "Kebijakan, peraturan, dan prosedur kerja",
+   "w": [
+    "Kenaikan gaji",
+    "Pergantian manajemen",
+    "Pembelian alat baru"
+   ],
+   "e": ""
+  },
+  {
+   "id": "pg74",
+   "m": 3,
+   "q": "Kejadian yang tidak diinginkan namun tidak mengakibatkan orang cidera atau kerusakan alat (hampir celaka) disebut…",
+   "a": "Incident (near miss)",
+   "w": [
+    "Accident",
+    "Kecelakaan berat",
+    "Penyakit akibat kerja"
+   ],
+   "e": ""
+  },
+  {
+   "id": "pg75",
+   "m": 3,
+   "q": "Teori piramida kecelakaan Bird dengan rasio 1 : 10 : 30 : 600 menggambarkan…",
+   "a": "1 fatal/cidera berat : 10 cidera ringan : 30 kerusakan properti : 600 near miss",
+   "w": [
+    "1 near miss : 10 cidera ringan : 30 fatal : 600 kerusakan",
+    "1 kerusakan : 10 fatal : 30 near miss : 600 cidera ringan",
+    "1 audit : 10 inspeksi : 30 rapat : 600 temuan"
+   ],
+   "e": "Artinya, mengendalikan near miss berarti mencegah kecelakaan besar."
+  },
+  {
+   "id": "pg76",
+   "m": 3,
+   "q": "Menurut H.W. Heinrich, penyebab kecelakaan terbesar (88%) adalah…",
+   "a": "Tindakan tidak aman (unsafe act)",
+   "w": [
+    "Kondisi tidak aman (unsafe condition)",
+    "Di luar kemampuan manusia (act of God)",
+    "Kerusakan alat"
+   ],
+   "e": "Heinrich: 88% TTA, 10% KTA, 2% act of God."
+  },
+  {
+   "id": "pg77",
+   "m": 3,
+   "q": "Urutan model penyebab kerugian (loss causation model/teori domino) yang benar adalah…",
+   "a": "Kurangnya pengawasan → penyebab dasar → penyebab langsung → insiden → kerugian",
+   "w": [
+    "Penyebab langsung → kurangnya pengawasan → kerugian → insiden → penyebab dasar",
+    "Insiden → kerugian → penyebab dasar → penyebab langsung → kurangnya pengawasan",
+    "Kerugian → insiden → penyebab langsung → penyebab dasar → kurangnya pengawasan"
+   ],
+   "e": ""
+  },
+  {
+   "id": "pg78",
+   "m": 3,
+   "q": "Dalam model penyebab kecelakaan, faktor pribadi dan faktor pekerjaan termasuk…",
+   "a": "Penyebab dasar",
+   "w": [
+    "Penyebab langsung",
+    "Kerugian",
+    "Insiden"
+   ],
+   "e": "Penyebab langsung = TTA dan KTA."
+  },
+  {
+   "id": "pg79",
+   "m": 3,
+   "q": "Kurangnya pengawasan (lack of control) meliputi…",
+   "a": "Program kurang, standar tidak sesuai, dan penerapan standar tidak memadai",
+   "w": [
+    "Tindakan tidak aman dan kondisi tidak aman",
+    "Cidera, kerusakan alat, dan produksi terhenti",
+    "Faktor pribadi dan faktor pekerjaan"
+   ],
+   "e": ""
+  },
+  {
+   "id": "pg80",
+   "m": 3,
+   "q": "Perbaikan yang hanya ditujukan pada penyebab langsung kecelakaan bersifat…",
+   "a": "Sementara",
+   "w": [
+    "Permanen",
+    "Tidak diperlukan",
+    "Paling efektif"
+   ],
+   "e": "Perbaikan terhadap penyebab dasar bersifat permanen."
+  },
+  {
+   "id": "pg81",
+   "m": 3,
+   "q": "Berikut adalah kondisi tidak aman, KECUALI…",
+   "a": "Memberikan barang ke teman dengan cara melemparkan",
+   "w": [
+    "Penerangan kurang",
+    "Alat pelindung pernapasan rusak",
+    "Banyak gas berbahaya di tempat kerja"
+   ],
+   "e": "Melempar barang adalah tindakan (perilaku) tidak aman."
+  },
+  {
+   "id": "pg82",
+   "m": 3,
+   "q": "Operator dump truck menjalankan unit melebihi batas kecepatan di jalan angkut. Hal ini termasuk…",
+   "a": "Tindakan tidak aman",
+   "w": [
+    "Kondisi tidak aman",
+    "Penyebab dasar",
+    "Faktor pekerjaan"
+   ],
+   "e": ""
+  },
+  {
+   "id": "pg83",
+   "m": 3,
+   "q": "Di bawah ini yang merupakan biaya LANGSUNG kecelakaan adalah…",
+   "a": "Biaya pengobatan dan ganti rugi yang diasuransikan",
+   "w": [
+    "Upah lembur pekerja pengganti",
+    "Hilangnya bisnis dan nama baik",
+    "Waktu pengawas untuk penyelidikan"
+   ],
+   "e": "Teori gunung es: biaya tidak langsung (di bawah permukaan) jauh lebih besar dari biaya langsung."
+  },
+  {
+   "id": "pg84",
+   "m": 3,
+   "q": "Berikut yang termasuk pengendalian PRA KONTAK adalah…",
+   "a": "Inspeksi terencana dan pelatihan",
+   "w": [
+    "Rescue dan pertolongan pertama",
+    "Klaim asuransi",
+    "Rehabilitasi korban"
+   ],
+   "e": "Pra kontak: leadership & administrasi, komunikasi, training, identifikasi bahaya, inspeksi terencana, evaluasi program, prosedur kerja."
+  },
+  {
+   "id": "pg85",
+   "m": 3,
+   "q": "Berikut yang termasuk pengendalian PASCA KONTAK adalah…",
+   "a": "Rescue & first aid serta pengendalian kebakaran/ledakan",
+   "w": [
+    "Kepemimpinan dan administrasi",
+    "Identifikasi bahaya",
+    "Prosedur kerja"
+   ],
+   "e": ""
+  },
+  {
+   "id": "pg86",
+   "m": 3,
+   "q": "SOP pekerjaan, catatan perawatan unit, dan izin kerja yang dikumpulkan saat investigasi termasuk unsur 4P yaitu…",
+   "a": "Paper",
+   "w": [
+    "People",
+    "Part",
+    "Position"
+   ],
+   "e": "4P: Position (posisi), People (orang/saksi), Part (bagian/peralatan), Paper (dokumen)."
+  },
+  {
+   "id": "pg87",
+   "m": 3,
+   "q": "Unsur 'H' pada metode 4W + 1H adalah…",
+   "a": "How (bagaimana kejadian terjadi)",
+   "w": [
+    "Human (manusia)",
+    "Hazard (bahaya)",
+    "Hour (jam kejadian)"
+   ],
+   "e": "4W+1H: Who, What, When, Where, How."
+  },
+  {
+   "id": "pg88",
+   "m": 3,
+   "q": "Penyelidikan di tempat kecelakaan harus segera dilakukan terutama agar…",
+   "a": "Fakta di lapangan tidak hilang atau berubah",
+   "w": [
+    "Pekerjaan bisa segera dilanjutkan",
+    "Pengawas tidak dianggap lamban",
+    "Tidak ada yang mendapat sanksi"
+   ],
+   "e": ""
+  },
+  {
+   "id": "pg89",
+   "m": 3,
+   "q": "Cara mewawancarai saksi kecelakaan yang benar adalah…",
+   "a": "Satu per satu dan terpisah agar diperoleh versi pribadi saksi tanpa pengaruh orang lain",
+   "w": [
+    "Bersama-sama agar saling mengingatkan",
+    "Dengan nada keras agar tidak berbohong",
+    "Beberapa hari kemudian setelah saksi tenang"
+   ],
+   "e": "Gunakan pertanyaan terbuka, jangan memotong, catat informasi penting, lalu cek ulang maksud saksi."
+  },
+  {
+   "id": "pg90",
+   "m": 3,
+   "q": "Atasan korban dan ahli peralatan yang tidak melihat kejadian tetapi memahami pekerjaan tersebut dalam investigasi disebut…",
+   "a": "Saksi tidak langsung",
+   "w": [
+    "Saksi langsung",
+    "Korban",
+    "Tersangka"
+   ],
+   "e": "Saksi langsung adalah orang (termasuk korban) yang berada di lokasi dan melihat kejadian."
+  },
+  {
+   "id": "pg91",
+   "m": 3,
+   "q": "Untuk kepentingan penyelidikan, keadaan tempat kecelakaan tidak boleh diubah, kecuali untuk…",
+   "a": "Memberikan pertolongan",
+   "w": [
+    "Melanjutkan produksi",
+    "Membersihkan area agar rapi",
+    "Memindahkan alat ke workshop"
+   ],
+   "e": "Tujuannya agar bukti tidak hilang dan analisis penyebab akurat."
+  },
+  {
+   "id": "pg92",
+   "m": 3,
+   "q": "Anda menemukan kecelakaan kendaraan dengan pengemudi terluka dan terjepit di kabin. Tindakan yang tepat adalah…",
+   "a": "Segera melapor ke tim tanggap darurat (ERT) dan menjaga korban tetap aman dan stabil",
+   "w": [
+    "Menarik paksa korban keluar lalu membawanya sendiri ke klinik",
+    "Hanya melapor ke pengawas korban",
+    "Memotret kejadian dulu untuk laporan"
+   ],
+   "e": "Menarik korban terjepit tanpa peralatan dan keahlian dapat memperparah cidera."
+  },
+  {
+   "id": "pg93",
+   "m": 3,
+   "q": "Akibat bila suatu kecelakaan tidak segera dilaporkan adalah…",
+   "a": "Tidak ada informasi yang dapat dievaluasi untuk mencegah kecelakaan serupa",
+   "w": [
+    "Produksi tetap berjalan tanpa gangguan",
+    "Departemen mendapat predikat tanpa kecelakaan secara sah",
+    "Tidak ada waktu terbuang untuk investigasi"
+   ],
+   "e": "Cidera yang tidak dilaporkan juga bisa memburuk (infeksi, agravasi) dan menjadi kebiasaan."
+  },
+  {
+   "id": "pg94",
+   "m": 3,
+   "q": "Berikut alasan pekerja enggan melaporkan kecelakaan, KECUALI…",
+   "a": "Ingin perusahaan belajar dari kejadian",
+   "w": [
+    "Takut catatan/record tidak baik",
+    "Takut terkena sanksi disiplin",
+    "Tidak ingin pekerjaan terganggu"
+   ],
+   "e": ""
+  },
+  {
+   "id": "pg95",
+   "m": 3,
+   "q": "Tujuan investigasi kecelakaan adalah berikut ini, KECUALI…",
+   "a": "Mencari pekerja yang bersalah untuk dihukum",
+   "w": [
+    "Mengetahui kronologis kecelakaan",
+    "Menentukan penyebab kecelakaan",
+    "Mengembangkan cara-cara pencegahan"
+   ],
+   "e": ""
+  },
+  {
+   "id": "pg96",
+   "m": 3,
+   "q": "Pengawas langsung tepat menjadi pemeriksa kecelakaan karena alasan berikut, KECUALI…",
+   "a": "Tidak mengenal pekerja sehingga lebih objektif",
+   "w": [
+    "Paham pekerja dan kondisi",
+    "Berkepentingan pribadi",
+    "Harus mulai mengambil tindakan perbaikan"
+   ],
+   "e": "Manajer dilibatkan bila potensi tinggi, lintas area, atau perbaikan berbiaya besar."
+  },
+  {
+   "id": "pg97",
+   "m": 3,
+   "q": "Tindakan perbaikan hasil investigasi dapat berupa berikut ini, KECUALI…",
+   "a": "Menyembunyikan laporan kecelakaan",
+   "w": [
+    "Rekayasa (engineering)",
+    "Instruksi/cara kerja/prosedur",
+    "Penempatan orang dan penetapan tugas"
+   ],
+   "e": ""
+  },
+  {
+   "id": "pg98",
+   "m": 4,
+   "q": "Segala sesuatu yang berpotensi menyebabkan kerugian (cidera manusia, kerusakan alat/proses/lingkungan) disebut…",
+   "a": "Bahaya (hazard)",
+   "w": [
+    "Risiko (risk)",
+    "Insiden",
+    "Kerugian"
+   ],
+   "e": "Risiko adalah kemungkinan mendapatkan kerugian dari suatu bahaya."
+  },
+  {
+   "id": "pg99",
+   "m": 4,
+   "q": "Kebisingan dari excavator tetap ada walaupun kabin sudah dipasang peredam, sehingga operator masih harus memakai ear plug. Kebisingan yang tersisa ini disebut…",
+   "a": "Risiko sisa (residual risk)",
+   "w": [
+    "Risiko awal",
+    "Bahaya laten",
+    "Risiko nol"
+   ],
+   "e": "Risiko sisa umumnya dikendalikan dengan APD sebagai langkah terakhir."
+  },
+  {
+   "id": "pg100",
+   "m": 4,
+   "q": "Operator excavator terpapar kebisingan 95 dB dan getaran seluruh tubuh selama shift. Jenis bahaya tersebut adalah…",
+   "a": "Fisik",
+   "w": [
+    "Kimia",
+    "Biologi",
+    "Psikososial"
+   ],
+   "e": "Fisik: bising, getaran, cahaya, radiasi, suhu, tekanan."
+  },
+  {
+   "id": "pg101",
+   "m": 4,
+   "q": "Seorang welder menghirup asap logam (fume) saat mengelas di workshop. Jenis bahaya tersebut adalah…",
+   "a": "Kimia",
+   "w": [
+    "Fisik",
+    "Mekanis",
+    "Ergonomi"
+   ],
+   "e": "Kimia: debu, asap, gas, uap, fume, kabut."
+  },
+  {
+   "id": "pg102",
+   "m": 4,
+   "q": "Tangan mekanik tertarik ke V-belt dan pulley yang berputar. Jenis bahaya tersebut adalah…",
+   "a": "Mekanis",
+   "w": [
+    "Ergonomi",
+    "Kelistrikan",
+    "Lingkungan sekitar"
+   ],
+   "e": "Mekanis: titik potong, titik jepit (nip/pinch point), bagian berputar."
+  },
+  {
+   "id": "pg103",
+   "m": 4,
+   "q": "Pekerja gudang mengangkat karung berulang kali dengan posisi membungkuk sehingga sering sakit pinggang. Jenis bahaya tersebut adalah…",
+   "a": "Ergonomi",
+   "w": [
+    "Kimia",
+    "Biologi",
+    "Kelistrikan"
+   ],
+   "e": "Ergonomi: gerakan berulang, overexertion, posisi canggung, ruang sempit, fatigue."
+  },
+  {
+   "id": "pg104",
+   "m": 4,
+   "q": "Operator senior merasa sok jago, tidak peduli, dan sering mengabaikan SOP. Jenis bahaya tersebut adalah…",
+   "a": "Tingkah laku",
+   "w": [
+    "Psikososial",
+    "Fisik",
+    "Mekanis"
+   ],
+   "e": "Psikososial: intimidasi, trauma, pola gilir kerja/promosi, pengorganisasian kerja."
+  },
+  {
+   "id": "pg105",
+   "m": 4,
+   "q": "Paparan debu silika bertahun-tahun yang menyebabkan penyakit paru pada pekerja crusher termasuk…",
+   "a": "Bahaya kesehatan",
+   "w": [
+    "Bahaya keselamatan",
+    "Risiko nol",
+    "Kejadian berbahaya"
+   ],
+   "e": "Bahaya kesehatan menyebabkan sakit/gangguan kesehatan; bahaya keselamatan menyebabkan cidera atau kerusakan."
+  },
+  {
+   "id": "pg106",
+   "m": 4,
+   "q": "Nilai risiko dalam metode yang dipelajari dihitung dengan rumus…",
+   "a": "Risiko = F + S + P (kekerapan + keparahan + kemungkinan)",
+   "w": [
+    "Risiko = F × S × P × 100",
+    "Risiko = S − P",
+    "Risiko = F ÷ S"
+   ],
+   "e": ""
+  },
+  {
+   "id": "pg107",
+   "m": 4,
+   "q": "Penilaian suatu pekerjaan menghasilkan kekerapan 20, keparahan 30, dan kemungkinan 15. Nilai dan kategori risikonya adalah…",
+   "a": "65 – bahaya serius, harus dikoreksi segera tanpa penundaan",
+   "w": [
+    "65 – bahaya sedang, perbaikan dapat ditunda",
+    "9.000 – bahaya ringan",
+    "45 – bahaya sedang"
+   ],
+   "e": "61–100 serius; 31–60 sedang; 1–30 ringan."
+  },
+  {
+   "id": "pg108",
+   "m": 4,
+   "q": "Penilaian risiko lain menghasilkan kekerapan 10, keparahan 20, dan kemungkinan 5. Tindakan yang tepat adalah…",
+   "a": "Bahaya sedang (35): perbaiki sesegera mungkin; peringatan, APD, dan pemberitahuan sebagai tindakan sementara",
+   "w": [
+    "Bahaya serius (35): hentikan seluruh operasi tambang",
+    "Bahaya ringan (35): tidak perlu tindakan apa pun",
+    "Bahaya serius (1.000): koreksi tanpa penundaan"
+   ],
+   "e": ""
+  },
+  {
+   "id": "pg109",
+   "m": 4,
+   "q": "Nilai keparahan (severity) 50 menunjukkan akibat…",
+   "a": "Kematian, kelumpuhan, atau kebutaan",
+   "w": [
+    "Tidak ada cidera",
+    "Goresan dan memar",
+    "Luka perlu jahitan"
+   ],
+   "e": ""
+  },
+  {
+   "id": "pg110",
+   "m": 4,
+   "q": "Urutan hirarki pengendalian bahaya dari yang paling efektif adalah…",
+   "a": "Eliminasi → substitusi → rekayasa (engineering) → administratif → APD",
+   "w": [
+    "APD → administratif → rekayasa → substitusi → eliminasi",
+    "Substitusi → APD → eliminasi → administratif → rekayasa",
+    "Administratif → eliminasi → APD → substitusi → rekayasa"
+   ],
+   "e": ""
+  },
+  {
+   "id": "pg111",
+   "m": 4,
+   "q": "Rangka konveyor dirakit di permukaan tanah lalu diangkat utuh sehingga pekerjaan di ketinggian tidak diperlukan lagi. Ini contoh pengendalian…",
+   "a": "Eliminasi",
+   "w": [
+    "Substitusi",
+    "Administratif",
+    "APD"
+   ],
+   "e": "Eliminasi menghilangkan sumber bahayanya."
+  },
+  {
+   "id": "pg112",
+   "m": 4,
+   "q": "Mengganti cairan pembersih berbahan pelarut beracun dengan cairan yang kurang berbahaya adalah contoh pengendalian…",
+   "a": "Substitusi",
+   "w": [
+    "Eliminasi",
+    "Rekayasa",
+    "APD"
+   ],
+   "e": ""
+  },
+  {
+   "id": "pg113",
+   "m": 4,
+   "q": "Memasang peredam suara, ventilasi isap (exhaust), dan pelindung (guard) pada mesin termasuk pengendalian…",
+   "a": "Rekayasa (engineering control)",
+   "w": [
+    "Administratif",
+    "Eliminasi",
+    "APD"
+   ],
+   "e": "Rekayasa ditujukan langsung pada sumber bahaya."
+  },
+  {
+   "id": "pg114",
+   "m": 4,
+   "q": "Mengatur ulang shift kerja dan mengendalikan jalan masuk ke area kerja termasuk pengendalian…",
+   "a": "Administratif",
+   "w": [
+    "Rekayasa",
+    "Substitusi",
+    "Eliminasi"
+   ],
+   "e": ""
+  },
+  {
+   "id": "pg115",
+   "m": 4,
+   "q": "APD ditempatkan sebagai pilihan terakhir dalam hirarki pengendalian karena…",
+   "a": "Tidak menghilangkan bahaya, hanya melindungi pekerja, dan efektivitasnya bergantung pada pemakaian",
+   "w": [
+    "Harganya paling mahal",
+    "Paling sulit diperoleh",
+    "Dilarang oleh peraturan"
+   ],
+   "e": "Syarat APD: enak dipakai, melindungi sesuai fungsi, sesuai standar, jumlah mencukupi."
+  },
+  {
+   "id": "pg116",
+   "m": 4,
+   "q": "Klasifikasi bahaya kelas B (serius) pengendaliannya harus tuntas dalam waktu…",
+   "a": "1 minggu",
+   "w": [
+    "Tanpa penundaan",
+    "1 bulan",
+    "1 tahun"
+   ],
+   "e": "Kelas A: segera tanpa penundaan; B: 1 minggu; C: 1 bulan."
+  },
+  {
+   "id": "pg117",
+   "m": 4,
+   "q": "Sebelum pekerja menggunakan bahan kimia yang baru pertama kali dipakai, hal yang perlu dilakukan terlebih dahulu adalah…",
+   "a": "Membaca label dan Lembar Data Keselamatan (MSDS/SDS) bahan tersebut",
+   "w": [
+    "Langsung memakai APD apa saja",
+    "Bekerja dengan sangat hati-hati saja",
+    "Meminta ditemani petugas safety"
+   ],
+   "e": "MSDS memuat bahaya, APD yang sesuai, penyimpanan, dan penanganan darurat."
+  },
+  {
+   "id": "pg118",
+   "m": 4,
+   "q": "Profil risiko sangat penting digunakan sebagai dasar untuk mengidentifikasi…",
+   "a": "Pekerjaan yang kritis",
+   "w": [
+    "Semua pekerjaan tanpa pengecualian",
+    "Pekerjaan administrasi kantor",
+    "Pekerjaan yang ringan dan rutin"
+   ],
+   "e": ""
+  },
+  {
+   "id": "pg119",
+   "m": 4,
+   "q": "Langkah pertama dalam proses identifikasi bahaya dan pengendalian risiko adalah…",
+   "a": "Identifikasi seluruh operasi",
+   "w": [
+    "Menentukan action plan",
+    "Memilih APD",
+    "Menghitung biaya"
+   ],
+   "e": "Urutan: operasi → tugas → bahaya/risiko tiap tugas → orang terdampak → existing control → memadai? → further control → action plan."
+  },
+  {
+   "id": "pg120",
+   "m": 4,
+   "q": "Kelompok pekerja yang perlu perhatian khusus dalam penilaian risiko antara lain berikut ini, KECUALI…",
+   "a": "Pekerja berpengalaman dan sehat",
+   "w": [
+    "Pekerja usia muda",
+    "Pekerja baru dan ibu sedang mengandung",
+    "Personil dengan kondisi kesehatan khusus"
+   ],
+   "e": ""
+  },
+  {
+   "id": "pg121",
+   "m": 4,
+   "q": "Ear plug dan ear muff melindungi telinga, sedangkan face shield melindungi…",
+   "a": "Muka",
+   "w": [
+    "Kepala",
+    "Tangan",
+    "Kaki"
+   ],
+   "e": "Helm–kepala, goggles–mata, gloves–tangan, safety shoes–kaki, apron–tubuh."
+  },
+  {
+   "id": "pg122",
+   "m": 5,
+   "q": "Undang-undang tentang Perlindungan dan Pengelolaan Lingkungan Hidup adalah…",
+   "a": "UU No. 32 Tahun 2009",
+   "w": [
+    "UU No. 1 Tahun 1970",
+    "UU No. 13 Tahun 2003",
+    "UU No. 5 Tahun 1990"
+   ],
+   "e": "UU 5/1990 = konservasi sumber daya alam hayati dan ekosistemnya."
+  },
+  {
+   "id": "pg123",
+   "m": 5,
+   "q": "Peraturan pemerintah yang mengatur Reklamasi dan Pascatambang adalah…",
+   "a": "PP No. 78 Tahun 2010",
+   "w": [
+    "PP No. 50 Tahun 2012",
+    "PP No. 19 Tahun 1973",
+    "PP No. 66 Tahun 2014"
+   ],
+   "e": ""
+  },
+  {
+   "id": "pg124",
+   "m": 5,
+   "q": "Peraturan yang menjadi acuan pengelolaan limbah B3 dalam materi adalah…",
+   "a": "PP No. 101 Tahun 2014",
+   "w": [
+    "PP No. 55 Tahun 2010",
+    "Permen ESDM No. 26 Tahun 2018",
+    "UU No. 13 Tahun 2003"
+   ],
+   "e": ""
+  },
+  {
+   "id": "pg125",
+   "m": 5,
+   "q": "Kegiatan sepanjang tahapan usaha pertambangan untuk menata, memulihkan, dan memperbaiki kualitas lingkungan dan ekosistem agar berfungsi kembali sesuai peruntukannya disebut…",
+   "a": "Reklamasi",
+   "w": [
+    "Pascatambang",
+    "Pascaoperasi",
+    "Eksplorasi"
+   ],
+   "e": ""
+  },
+  {
+   "id": "pg126",
+   "m": 5,
+   "q": "Kegiatan terencana, sistematis, dan berlanjut SETELAH akhir sebagian atau seluruh kegiatan usaha pertambangan untuk memulihkan fungsi lingkungan dan sosial disebut…",
+   "a": "Pascatambang",
+   "w": [
+    "Reklamasi",
+    "Studi kelayakan",
+    "Konstruksi"
+   ],
+   "e": "Bila yang berakhir kegiatan pengolahan/pemurnian, disebut pascaoperasi."
+  },
+  {
+   "id": "pg127",
+   "m": 5,
+   "q": "Kajian mengenai dampak penting suatu usaha/kegiatan yang direncanakan pada lingkungan hidup disebut…",
+   "a": "AMDAL",
+   "w": [
+    "UKL-UPL",
+    "RKAB",
+    "SMKP"
+   ],
+   "e": "Usaha yang tidak berdampak penting cukup memiliki UKL-UPL."
+  },
+  {
+   "id": "pg128",
+   "m": 5,
+   "q": "Berikut adalah kriteria operasi produksi batubara yang wajib AMDAL menurut Permen LHK 4/2021, KECUALI…",
+   "a": "Kapasitas produksi ≥ 100.000 ton/tahun",
+   "w": [
+    "Luas perizinan ≥ 200 ha",
+    "Luas daerah terbuka ≥ 50 ha/tahun (kumulatif)",
+    "Material penutup dipindahkan ≥ 4.000.000 BCM/tahun"
+   ],
+   "e": "Kriteria kapasitas produksi batubara adalah ≥ 1.000.000 ton/tahun."
+  },
+  {
+   "id": "pg129",
+   "m": 5,
+   "q": "Air asam tambang terjadi akibat…",
+   "a": "Oksidasi mineral sulfida oleh air dan oksigen",
+   "w": [
+    "Pencampuran batubara dengan kapur",
+    "Asap kendaraan",
+    "Penggunaan air raksa"
+   ],
+   "e": "Mineral sulfida + O₂ + H₂O → H₂SO₄."
+  },
+  {
+   "id": "pg130",
+   "m": 5,
+   "q": "Penanggulangan air asam tambang secara AKTIF dilakukan dengan…",
+   "a": "Bahan kimia penetral seperti kapur atau soda kaustik",
+   "w": [
+    "Membuat lahan basah (wetland)",
+    "Open limestone channel",
+    "Membiarkan air mengalir ke sungai"
+   ],
+   "e": "Wetland dan open limestone channel adalah cara pasif."
+  },
+  {
+   "id": "pg131",
+   "m": 5,
+   "q": "Berikut upaya PENCEGAHAN air asam tambang, KECUALI…",
+   "a": "Membuang batuan sulfida langsung ke sungai",
+   "w": [
+    "Kajian geokimia",
+    "Pengkapsulan (dry cover)",
+    "Metode perendaman (wet cover)"
+   ],
+   "e": ""
+  },
+  {
+   "id": "pg132",
+   "m": 5,
+   "q": "Kolam yang berfungsi memisahkan sisa oli/minyak/limbah hidrokarbon dari air buangan workshop disebut…",
+   "a": "Oil trap",
+   "w": [
+    "Settling pond",
+    "Tailing pond",
+    "Sump"
+   ],
+   "e": "Settling pond (kolam pengendap) mengendapkan lumpur dari air limpasan."
+  },
+  {
+   "id": "pg133",
+   "m": 5,
+   "q": "Pada kolam pengendap, operator menambahkan flokulan dan kapur. Tujuannya adalah…",
+   "a": "Mempercepat pengendapan lumpur dan menaikkan pH agar air memenuhi baku mutu sebelum dilepas",
+   "w": [
+    "Menambah volume air kolam",
+    "Membunuh ikan di kolam",
+    "Menurunkan pH agar air lebih asam"
+   ],
+   "e": ""
+  },
+  {
+   "id": "pg134",
+   "m": 5,
+   "q": "Oli bekas, majun berminyak, dan filter oli bekas dari workshop harus diperlakukan sebagai…",
+   "a": "Limbah B3 yang disimpan di TPS limbah B3 berizin",
+   "w": [
+    "Sampah organik",
+    "Sampah anorganik biasa",
+    "Material timbunan disposal"
+   ],
+   "e": "Limbah B3 dipisahkan padat/cair, diberi simbol & label, lalu diserahkan ke pihak pengolah berizin."
+  },
+  {
+   "id": "pg135",
+   "m": 5,
+   "q": "Pembuatan lantai bengkel kedap cairan dan atap dengan talang air ke drainase bertujuan…",
+   "a": "Mencegah ceceran oli bercampur air hujan sehingga mencemari tanah dan air",
+   "w": [
+    "Mempercantik bangunan bengkel",
+    "Mengurangi biaya listrik",
+    "Memperluas area parkir unit"
+   ],
+   "e": ""
+  },
+  {
+   "id": "pg136",
+   "m": 5,
+   "q": "Menurut UU No. 32 Tahun 2009, masuknya makhluk hidup, zat, energi, atau komponen lain ke lingkungan oleh kegiatan manusia sehingga melampaui baku mutu disebut…",
+   "a": "Pencemaran lingkungan hidup",
+   "w": [
+    "Kerusakan lingkungan hidup",
+    "Reklamasi",
+    "Konservasi"
+   ],
+   "e": "Kerusakan lingkungan = perubahan sifat fisik/kimia/hayati yang melampaui kriteria baku kerusakan."
+  },
+  {
+   "id": "pg137",
+   "m": 5,
+   "q": "Berikut adalah potensi dampak lingkungan kegiatan pertambangan, KECUALI…",
+   "a": "Bertambahnya cadangan mineral di lokasi tambang",
+   "w": [
+    "Perubahan bentang alam",
+    "Penurunan kualitas air permukaan dan air tanah",
+    "Perubahan iklim mikro"
+   ],
+   "e": ""
+  },
+  {
+   "id": "pg138",
+   "m": 5,
+   "q": "Berikut yang termasuk karakteristik usaha pertambangan adalah…",
+   "a": "Padat modal, teknologi, dan risiko serta sumber daya tidak terbarukan",
+   "w": [
+    "Modal kecil dan risiko rendah",
+    "Sumber daya dapat diperbarui",
+    "Periode sebelum produksi sangat singkat"
+   ],
+   "e": ""
+  },
+  {
+   "id": "pg139",
+   "m": 5,
+   "q": "Pengelolaan debu, pengendalian emisi gas buang, dan pengelolaan kegiatan peledakan termasuk upaya…",
+   "a": "Pengendalian emisi",
+   "w": [
+    "Kestabilan lereng",
+    "Pengelolaan tailing",
+    "Penutupan tambang"
+   ],
+   "e": ""
+  },
+  {
+   "id": "pg140",
+   "m": 5,
+   "q": "Lokasi penumpukan tanah zona pengakaran (tanah pucuk) disebut…",
+   "a": "Bank top soil",
+   "w": [
+    "Disposal",
+    "Stockpile batubara",
+    "Sump"
+   ],
+   "e": "Tanah pucuk dipisahkan dan disimpan untuk dipakai kembali saat reklamasi/revegetasi."
+  },
+  {
+   "id": "pg141",
+   "m": 5,
+   "q": "Pembuatan drainase, sumur pantau, serta kajian hidrologi dan hidrogeologi termasuk upaya…",
+   "a": "Pengendalian erosi dan sedimentasi",
+   "w": [
+    "Pengendalian emisi",
+    "Penanggulangan air asam aktif",
+    "Pengelolaan limbah B3"
+   ],
+   "e": ""
+  },
+  {
+   "id": "pg142",
+   "m": 5,
+   "q": "Menurut Kepmen ESDM 1827/2018, proses pengolahan/pemurnian bijih emas dilakukan…",
+   "a": "Tanpa menggunakan air raksa (merkuri)",
+   "w": [
+    "Dengan air raksa dalam jumlah besar",
+    "Dengan membuang tailing ke sungai",
+    "Tanpa kolam pengendap"
+   ],
+   "e": ""
+  },
+  {
+   "id": "pg143",
+   "m": 5,
+   "q": "Kajian geoteknik pada pit, lokasi disposal, dan bank top soil dilakukan untuk menjamin…",
+   "a": "Kestabilan lereng",
+   "w": [
+    "Kualitas udara",
+    "Pengurangan limbah B3",
+    "Kesuburan tanah"
+   ],
+   "e": ""
+  },
+  {
+   "id": "pg144",
+   "m": 6,
+   "q": "Tujuan inspeksi K3 adalah berikut ini, KECUALI…",
+   "a": "Mencari kesalahan pekerja",
+   "w": [
+    "Identifikasi kondisi tidak aman",
+    "Identifikasi tindakan tidak aman",
+    "Menentukan penyebab dasar dan melakukan perbaikan"
+   ],
+   "e": ""
+  },
+  {
+   "id": "pg145",
+   "m": 6,
+   "q": "Sebagai pengawas, kapan Anda perlu mengadakan inspeksi K3 di area tanggung jawab Anda?",
+   "a": "Selama jam kerja, setiap kali berada di area tanggung jawab",
+   "w": [
+    "Hanya bila ada waktu senggang",
+    "Hanya dalam hal-hal khusus",
+    "Hanya seminggu sekali sesuai jadwal"
+   ],
+   "e": ""
+  },
+  {
+   "id": "pg146",
+   "m": 6,
+   "q": "Berdasarkan tanggung jawabnya, inspeksi K3 dibagi menjadi…",
+   "a": "Inspeksi eksternal dan inspeksi internal",
+   "w": [
+    "Inspeksi harian dan mingguan",
+    "Inspeksi alat dan inspeksi orang",
+    "Inspeksi formal dan nonformal"
+   ],
+   "e": "Berdasarkan pelaksanaan: inspeksi terencana dan tidak terencana."
+  },
+  {
+   "id": "pg147",
+   "m": 6,
+   "q": "Kelemahan inspeksi tidak terencana antara lain…",
+   "a": "Hanya memeriksa KTA, hampir semua TTA lepas dari pengamatan",
+   "w": [
+    "Pencatatan selalu lengkap",
+    "Perbaikan selalu sampai penyebab dasar",
+    "Daerah yang diinspeksi diketahui"
+   ],
+   "e": ""
+  },
+  {
+   "id": "pg148",
+   "m": 6,
+   "q": "Keuntungan utama inspeksi terencana adalah…",
+   "a": "Tindakan pembetulan dan pencegahan yang mendasar (sampai penyebab dasar)",
+   "w": [
+    "Daerah yang dikunjungi sudah dipersiapkan",
+    "Pelanggaran kecil sudah ditangani pekerja",
+    "Tidak mengganggu pekerja"
+   ],
+   "e": ""
+  },
+  {
+   "id": "pg149",
+   "m": 6,
+   "q": "Keuntungan menggunakan daftar periksa (checklist) dalam inspeksi adalah…",
+   "a": "Tidak ada yang terlewati dan bagian yang diinspeksi diketahui dengan baik",
+   "w": [
+    "Tidak perlu belajar teknik inspeksi",
+    "Tidak perlu membawa catatan",
+    "Menghindari keluhan pekerja"
+   ],
+   "e": ""
+  },
+  {
+   "id": "pg150",
+   "m": 6,
+   "q": "Jenis inspeksi terencana meliputi…",
+   "a": "Inspeksi umum, inspeksi tata graha (housekeeping), dan inspeksi bagian/objek kritis",
+   "w": [
+    "Inspeksi mendadak, inspeksi malam, dan inspeksi lisan",
+    "Inspeksi pemerintah, inspeksi direksi, dan inspeksi tamu",
+    "Inspeksi bulanan, inspeksi tahunan, dan inspeksi lima tahunan"
+   ],
+   "e": ""
+  },
+  {
+   "id": "pg151",
+   "m": 6,
+   "q": "Lima objek tanggung jawab inspeksi K3 adalah pekerja, peralatan, material, metode, dan…",
+   "a": "Lingkungan kerja",
+   "w": [
+    "Keuangan",
+    "Pemasaran",
+    "Jabatan"
+   ],
+   "e": ""
+  },
+  {
+   "id": "pg152",
+   "m": 6,
+   "q": "Urutan siklus pengamatan dalam inspeksi yang benar adalah…",
+   "a": "Memutuskan → berhenti → mengamati → bertindak → melaporkan",
+   "w": [
+    "Mengamati → melaporkan → berhenti → memutuskan → bertindak",
+    "Bertindak → memutuskan → mengamati → berhenti → melaporkan",
+    "Melaporkan → mengamati → bertindak → berhenti → memutuskan"
+   ],
+   "e": ""
+  },
+  {
+   "id": "pg153",
+   "m": 6,
+   "q": "Pekerja yang tiba-tiba membetulkan APD atau menghentikan pekerjaan saat pengawas datang termasuk objek pengamatan…",
+   "a": "Reaksi/perbuatan seseorang",
+   "w": [
+    "Posisi seseorang",
+    "Perkakas dan peralatan",
+    "Tata cara prosedur kerja"
+   ],
+   "e": "Reaksi tersebut menandakan sebelumnya terjadi tindakan tidak aman."
+  },
+  {
+   "id": "pg154",
+   "m": 6,
+   "q": "Seorang rigger berdiri tepat di jalur ayunan beban dan di dekat sling yang sedang tegang. Dalam inspeksi, temuan ini termasuk objek pengamatan…",
+   "a": "Posisi seseorang",
+   "w": [
+    "Reaksi seseorang",
+    "Tata cara prosedur kerja",
+    "Perkakas dan peralatan"
+   ],
+   "e": "Posisi: terbentur, terjepit, jatuh, panas/dingin, terhirup, tersengat listrik, memforsir tenaga."
+  },
+  {
+   "id": "pg155",
+   "m": 6,
+   "q": "Anda melihat karyawan memakai perkakas tangan. Aspek berikut harus diperiksa, KECUALI…",
+   "a": "Harga dan merek perkakas",
+   "w": [
+    "Kesesuaian perkakas dengan pekerjaan",
+    "Cara penggunaan yang benar",
+    "Kondisi perkakas aman digunakan"
+   ],
+   "e": ""
+  },
+  {
+   "id": "pg156",
+   "m": 6,
+   "q": "Pengamatan total saat inspeksi dilakukan dengan menggunakan…",
+   "a": "Panca indera: melihat, mendengar, mencium, meraba, merasakan",
+   "w": [
+    "Hanya penglihatan",
+    "Hanya laporan pekerja",
+    "Hanya kamera CCTV"
+   ],
+   "e": "Melihat atas, bawah, depan, belakang; mendengar suara aneh; mencium bau aneh; meraba suhu/getaran."
+  },
+  {
+   "id": "pg157",
+   "m": 6,
+   "q": "Temuan inspeksi diberi nilai risiko 30. Berdasarkan klasifikasi temuan (2–8 C, 9–27 B, 28–48 A, 49–125 AA), kode temuan tersebut adalah…",
+   "a": "A (risiko tinggi)",
+   "w": [
+    "B (risiko sedang)",
+    "C (risiko rendah)",
+    "AA (kritis)"
+   ],
+   "e": ""
+  },
+  {
+   "id": "pg158",
+   "m": 6,
+   "q": "Temuan inspeksi yang harus mendapat perhatian paling besar dalam laporan adalah…",
+   "a": "Temuan berisiko tinggi yang dapat menyebabkan kematian atau cacat tetap (kelas A)",
+   "w": [
+    "Temuan administrasi ringan",
+    "Temuan yang paling mudah diperbaiki",
+    "Temuan yang paling murah biayanya"
+   ],
+   "e": ""
+  },
+  {
+   "id": "pg159",
+   "m": 6,
+   "q": "Inspeksi terencana periodik perlu dilakukan untuk mencakup…",
+   "a": "Objek kritis yang tidak terlihat hanya dengan observasi serta daerah kerja yang tidak aktif",
+   "w": [
+    "Hanya area kantor",
+    "Hanya kendaraan baru",
+    "Hanya area dengan produksi tinggi"
+   ],
+   "e": ""
+  },
+  {
+   "id": "pg160",
+   "m": 6,
+   "q": "Tahapan inspeksi yang benar adalah…",
+   "a": "Persiapan → pelaksanaan → laporan → tindak lanjut",
+   "w": [
+    "Laporan → persiapan → tindak lanjut → pelaksanaan",
+    "Pelaksanaan → laporan → persiapan → selesai",
+    "Tindak lanjut → pelaksanaan → persiapan → laporan"
+   ],
+   "e": ""
+  },
+  {
+   "id": "pg161",
+   "m": 6,
+   "q": "Jika temuan inspeksi tidak ditindaklanjuti, pihak yang dapat mengingatkan/memberi teguran adalah…",
+   "a": "KTT",
+   "w": [
+    "Operator",
+    "Vendor",
+    "Petugas keamanan"
+   ],
+   "e": "Temuan juga ditindaklanjuti langsung di lokasi, diteruskan ke atasan, dan dibahas di rapat komite K3."
+  },
+  {
+   "id": "pg162",
+   "m": 6,
+   "q": "Saat menginspeksi jalan angkut dua jalur yang dilalui dump truck terbesar selebar 5,5 m, lebar jalan lurus minimum menurut Kepmen 1827 adalah…",
+   "a": "19,25 m",
+   "w": [
+    "11 m",
+    "16,5 m",
+    "27,5 m"
+   ],
+   "e": "Jalan dua jalur: 3,5 × lebar alat angkut terbesar (3,5 × 5,5 = 19,25 m). Jalan satu jalur: 2 ×."
+  },
+  {
+   "id": "pg163",
+   "m": 6,
+   "q": "Tanggul pengaman (safety berm) di sisi jalan angkut yang berbatasan dengan lereng, untuk truk dengan diameter roda 2,8 m, tingginya minimal…",
+   "a": "2,1 m",
+   "w": [
+    "1,4 m",
+    "2,8 m",
+    "0,7 m"
+   ],
+   "e": "Tinggi tanggul minimal ¾ diameter roda kendaraan terbesar (¾ × 2,8 = 2,1 m)."
+  },
+  {
+   "id": "pg164",
+   "m": 6,
+   "q": "Menurut standar jalan tambang Kepmen 1827, kemiringan (grade) jalan angkut maksimal adalah…",
+   "a": "12%",
+   "w": [
+    "20%",
+    "25%",
+    "5%"
+   ],
+   "e": "Kemiringan melintang (cross slope) minimal 2% agar air tidak menggenang."
+  },
+  {
+   "id": "pg165",
+   "m": 6,
+   "q": "Penanggung jawab area yang diinspeksi wajib melakukan berikut ini, KECUALI…",
+   "a": "Menghapus catatan temuan",
+   "w": [
+    "Evaluasi penyimpangan",
+    "Tindakan perbaikan/koreksi",
+    "Melaporkan perkembangan tindakan perbaikan"
+   ],
+   "e": ""
+  },
+  {
+   "id": "pg166",
+   "m": 7,
+   "q": "Prinsip dasar JSA adalah berikut ini, KECUALI…",
+   "a": "Ada bahaya yang tidak dapat diatasi sehingga dibiarkan",
+   "w": [
+    "Setiap kecelakaan selalu ada penyebabnya",
+    "Setiap tugas dapat diuraikan ke dalam urutan tahapan sederhana",
+    "Setiap tahap pekerjaan dapat dikenali bahayanya"
+   ],
+   "e": "Prinsip ke-4: setiap bahaya pada tahapan pekerjaan dapat diatasi."
+  },
+  {
+   "id": "pg167",
+   "m": 7,
+   "q": "Empat langkah utama pembuatan JSA adalah…",
+   "a": "Memilih pekerjaan → menguraikan langkah → identifikasi bahaya → mengendalikan",
+   "w": [
+    "Identifikasi bahaya → memilih APD → melapor → selesai",
+    "Menguraikan langkah → membuat laporan → audit → memilih pekerjaan",
+    "Mengendalikan → memilih pekerjaan → identifikasi → menguraikan"
+   ],
+   "e": ""
+  },
+  {
+   "id": "pg168",
+   "m": 7,
+   "q": "Pekerjaan yang paling diprioritaskan untuk dibuatkan JSA adalah…",
+   "a": "Pekerjaan kritis: tugas baru atau pekerjaan dengan kekerapan, peluang, dan keparahan kecelakaan tinggi",
+   "w": [
+    "Pekerjaan administrasi kantor",
+    "Pekerjaan yang paling mudah",
+    "Pekerjaan yang paling jarang diawasi"
+   ],
+   "e": ""
+  },
+  {
+   "id": "pg169",
+   "m": 7,
+   "q": "Pihak yang paling cocok membuat JSA adalah…",
+   "a": "Pengawas/supervisor dibantu karyawan, dan safety officer bila diperlukan",
+   "w": [
+    "Departemen K3 sendirian",
+    "Tingkat manajer",
+    "Konsultan keselamatan kerja"
+   ],
+   "e": "Pengawas menguasai pekerjaan anak buah, berkepentingan menyelamatkan mereka, dan punya catatan kecelakaan terlengkap."
+  },
+  {
+   "id": "pg170",
+   "m": 7,
+   "q": "Keuntungan membuat JSA dengan metode observasi dan diskusi adalah…",
+   "a": "Pembuat JSA melihat langsung langkah, bahan, alat, dan lingkungan kerja sehingga hasilnya lebih akurat",
+   "w": [
+    "Lebih cepat karena tidak perlu ke lapangan",
+    "Tidak perlu melibatkan pekerja",
+    "Dapat dibuat di kantor tanpa data"
+   ],
+   "e": ""
+  },
+  {
+   "id": "pg171",
+   "m": 7,
+   "q": "Berikut alasan menggunakan metode diskusi saja (tanpa observasi) dalam pembuatan JSA, KECUALI…",
+   "a": "Lebih praktis dan mudah dilaksanakan",
+   "w": [
+    "Pekerjaan baru yang belum pernah dilakukan",
+    "Pekerjaan sangat jarang dilakukan",
+    "Lokasi pekerjaan terpencil"
+   ],
+   "e": "Diskusi dipakai bila observasi tidak memungkinkan, bukan karena lebih mudah."
+  },
+  {
+   "id": "pg172",
+   "m": 7,
+   "q": "Pada metode observasi, saat memberi penjelasan kepada pekerja, pengawas harus menekankan bahwa yang dievaluasi adalah…",
+   "a": "Pekerjaannya, bukan pekerjanya",
+   "w": [
+    "Pekerjanya, bukan pekerjaannya",
+    "Gaji pekerja",
+    "Kecepatan kerja"
+   ],
+   "e": ""
+  },
+  {
+   "id": "pg173",
+   "m": 7,
+   "q": "Penulisan langkah kerja dalam JSA diawali dengan kata berimbuhan…",
+   "a": "Me- (contoh: Memarkir kendaraan)",
+   "w": [
+    "Di- (contoh: Diparkir)",
+    "Ter- (contoh: Terparkir)",
+    "Ber- (contoh: Berparkir)"
+   ],
+   "e": ""
+  },
+  {
+   "id": "pg174",
+   "m": 7,
+   "q": "Penulisan bahaya dalam JSA minimal memuat unsur…",
+   "a": "Subjek dan predikat (contoh: Tangan terjepit pintu kabin)",
+   "w": [
+    "Hanya kata 'bahaya'",
+    "Hanya nama alat",
+    "Hanya nama pekerja"
+   ],
+   "e": "Idealnya lengkap SPOK; bahaya dengan risiko tertinggi ditulis lebih dulu."
+  },
+  {
+   "id": "pg175",
+   "m": 7,
+   "q": "Tindakan pencegahan/pengendalian dalam JSA harus mengikuti…",
+   "a": "Hirarki kontrol bahaya",
+   "w": [
+    "Keinginan pekerja",
+    "Urutan abjad",
+    "Harga alat termurah"
+   ],
+   "e": "Langkah kerja juga harus lengkap dari persiapan sampai housekeeping."
+  },
+  {
+   "id": "pg176",
+   "m": 7,
+   "q": "Pemanfaatan JSA antara lain berikut ini, KECUALI…",
+   "a": "Menentukan gaji pekerja",
+   "w": [
+    "Orientasi pekerja baru/tugas baru",
+    "Bahan pertemuan kelompok/safety talk",
+    "Penyelidikan kecelakaan"
+   ],
+   "e": ""
+  },
+  {
+   "id": "pg177",
+   "m": 7,
+   "q": "Pada JSA penggantian roda LV, agar engine tidak dihidupkan orang lain saat pekerjaan berlangsung, tindakan yang tepat adalah…",
+   "a": "Cabut kunci kontak, amankan, dan pasang out of service tag",
+   "w": [
+    "Menutup pintu kendaraan",
+    "Memasang safety cone",
+    "Menyalakan klakson"
+   ],
+   "e": ""
+  },
+  {
+   "id": "pg178",
+   "m": 7,
+   "q": "Pada JSA penggantian roda LV, bahaya 'ban memutar saat dibuka' dikendalikan dengan…",
+   "a": "Mengendorkan nut roda sebelum kendaraan didongkrak",
+   "w": [
+    "Mendongkrak kendaraan setinggi mungkin",
+    "Membuka nut saat engine hidup",
+    "Tidak memakai sarung tangan"
+   ],
+   "e": "Untuk mencegah ban lepas saat jalan, nut dikencangkan dengan torque wrench sesuai spesifikasi."
+  },
+  {
+   "id": "pg179",
+   "m": 7,
+   "q": "Saat harus memarkir LV di jalan tambang yang menurun, cara yang paling aman adalah…",
+   "a": "Parkir di pinggir, pasang rem tangan dan ganjal roda, arahkan roda ke tebing/safety berm, dan masukkan gigi",
+   "w": [
+    "Parkir di tengah jalan agar terlihat",
+    "Cukup memasang rem tangan",
+    "Membiarkan engine menyala tanpa ganjal"
+   ],
+   "e": ""
+  },
+  {
+   "id": "pg180",
+   "m": 7,
+   "q": "Mengemudi di jalan tambang saat hujan lebat dan jarak pandang berkurang, tindakan paling aman adalah…",
+   "a": "Kecepatan di bawah batas yang diizinkan, nyalakan lampu, gunakan pinggir jalan sebagai patokan, dan jaga jarak aman",
+   "w": [
+    "Tetap pada batas kecepatan maksimum agar cepat sampai",
+    "Menyalakan lampu jauh dan mendahului kendaraan lain",
+    "Berhenti di tengah jalan sampai hujan reda"
+   ],
+   "e": ""
+  },
+  {
+   "id": "pg181",
+   "m": 7,
+   "q": "Pekerja di area tambang diwajibkan memakai rompi pemantul cahaya (reflektif) terutama agar…",
+   "a": "Mudah terlihat oleh pengemudi kendaraan dan operator alat",
+   "w": [
+    "Mengurangi rasa dingin",
+    "Menandakan jabatan pekerja",
+    "Mengikuti tren seragam"
+   ],
+   "e": ""
+  },
+  {
+   "id": "pg182",
+   "m": 7,
+   "q": "Bekerja di ruang terbatas (confined space) wajib memiliki izin khusus karena…",
+   "a": "Risikonya tinggi: dapat terjadi penumpukan gas berbahaya dan kekurangan oksigen dengan akses keluar terbatas",
+   "w": [
+    "Ruangannya kotor",
+    "Pekerjaannya membutuhkan waktu lama",
+    "Tidak ada penerangan sama sekali"
+   ],
+   "e": "Contoh izin kerja lain: kerja panas, penggalian, kerja dekat jaringan listrik udara, kerja di ketinggian."
+  },
+  {
+   "id": "pg183",
+   "m": 7,
+   "q": "Pada pekerjaan pengangkatan dengan crane, upaya mencegah beban mengayun (swing) yang dapat mengenai orang adalah…",
+   "a": "Menggunakan tag line dan memastikan titik berat beban tegak lurus dengan hook",
+   "w": [
+    "Mempercepat gerakan boom",
+    "Meminta orang memegang beban langsung dengan tangan",
+    "Mengangkat beban melebihi SWL agar stabil"
+   ],
+   "e": "Crane terguling dicegah dengan beban sesuai SWL dan outrigger terpasang penuh; dilarang berada di bawah beban."
+  },
+  {
+   "id": "pg184",
+   "m": 7,
+   "q": "Untuk mencegah pekerja jatuh dari perancah (scaffolding), pengendalian yang paling tepat adalah…",
+   "a": "Memasang pagar pengaman (guardrail) pada lantai kerja dan menggunakan prinsip 3 titik kontak saat naik",
+   "w": [
+    "Bekerja lebih cepat agar tidak lama di atas",
+    "Memakai sepatu bersol tipis",
+    "Mengikat material ke badan pekerja"
+   ],
+   "e": ""
+  },
+  {
+   "id": "pg185",
+   "m": 7,
+   "q": "Alat pengaman instalasi listrik yang paling tepat untuk melindungi orang dari bahaya tersengat arus listrik (electric shock) adalah…",
+   "a": "Earth Leakage Circuit Breaker (ELCB) / pengaman arus bocor",
+   "w": [
+    "Penangkal petir",
+    "Sekring (fuse)",
+    "Over Current Relay"
+   ],
+   "e": "Fuse dan OCR melindungi instalasi dari arus lebih, bukan melindungi orang dari sengatan."
+  }
+ ],
+ "esai": [
+  {
+   "id": "es186",
+   "m": 0,
+   "q": "Sebutkan minimal 5 (lima) peraturan perundangan yang terkait dengan keselamatan pertambangan mineral dan batubara!",
+   "model": "1) UU No. 1/1970 tentang Keselamatan Kerja; 2) UU No. 13/2003 tentang Ketenagakerjaan; 3) UU No. 3/2020 tentang Perubahan UU No. 4/2009 Minerba; 4) PP No. 19/1973 tentang Pengaturan & Pengawasan Keselamatan Kerja di bidang pertambangan; 5) PP No. 55/2010 tentang Pembinaan & Pengawasan; 6) PP No. 50/2012 tentang SMK3; 7) Permen ESDM No. 26/2018; 8) Kepmen ESDM No. 1827 K/30/MEM/2018; 9) Perkapolri No. 17/2017 tentang bahan peledak komersial.",
+   "need": 5,
+   "k": [
+    "UU 1/1970 Keselamatan Kerja|1970",
+    "UU 13/2003 Ketenagakerjaan|13 tahun 2003|2003",
+    "UU 3/2020 Minerba|3 tahun 2020|2020|4 tahun 2009|minerba",
+    "PP 19/1973|1973",
+    "PP 55/2010|55 tahun 2010|pp 55|pp no 55",
+    "PP 50/2012 SMK3|50 tahun 2012|2012|smk3",
+    "Permen ESDM 26/2018|26 tahun 2018|permen esdm 26|no 26",
+    "Kepmen ESDM 1827/2018|1827",
+    "Perkapolri 17/2017|17 tahun 2017|perkapolri|handak"
+   ],
+   "src": ""
+  },
+  {
+   "id": "es187",
+   "m": 0,
+   "q": "Jelaskan cara perhitungan statistik kecelakaan tambang: Frequency Rate (FR) dan Severity Rate (SR), serta apa kegunaannya!",
+   "model": "FR = (Jumlah korban kecelakaan ÷ Jumlah jam kerja) × 1.000.000 → tingkat kekerapan kecelakaan per sejuta jam kerja. SR = (Jumlah hari hilang ÷ Jumlah jam kerja) × 1.000.000 → tingkat keparahan kecelakaan per sejuta jam kerja. Statistik ini menjadi tolok ukur kinerja K3 dan KO serta dasar evaluasi program K3.",
+   "need": 5,
+   "k": [
+    "Frequency Rate|frequency|frekuensi|kekerapan",
+    "Jumlah korban/kecelakaan|jumlah korban|jumlah kecelakaan|korban",
+    "Jumlah jam kerja|jam kerja",
+    "Konstanta 1.000.000|1 000 000|1000000|satu juta|sejuta|1 juta",
+    "Severity Rate|severity|keparahan",
+    "Jumlah hari hilang|hari hilang",
+    "Tolok ukur kinerja K3|tolok ukur|tolak ukur|kinerja|evaluasi|perbandingan"
+   ],
+   "src": ""
+  },
+  {
+   "id": "es188",
+   "m": 0,
+   "q": "Sebutkan 3 (tiga) hak dan 3 (tiga) kewajiban pekerja tambang berdasarkan peraturan perundang-undangan!",
+   "model": "Hak: 1) mendapatkan pemeriksaan kesehatan yang menjadi kewajiban perusahaan; 2) mendapatkan pendidikan dan pelatihan yang memadai; 3) menyatakan keberatan bekerja kepada atasan bila persyaratan K3 tidak dipenuhi. Kewajiban: 1) mematuhi peraturan K3; 2) melaksanakan pekerjaan sesuai instruksi dan tata cara kerja yang aman; 3) menjaga keselamatan diri dan orang lain serta segera bertindak/melapor bila ada bahaya; 4) menggunakan dan merawat APD dengan benar; 5) memberi keterangan yang benar bila diminta IT atau KTT; 6) melaporkan setiap kecelakaan atau cidera.",
+   "need": 5,
+   "k": [
+    "Hak: pemeriksaan kesehatan|pemeriksaan kesehatan|kesehatan",
+    "Hak: pendidikan & pelatihan|pelatihan|pendidikan|diklat",
+    "Hak: menyatakan keberatan bila syarat K3 tidak dipenuhi|keberatan|menolak",
+    "Kewajiban: mematuhi peraturan K3|mematuhi|patuh|peraturan",
+    "Kewajiban: bekerja sesuai instruksi/tata cara kerja aman|instruksi|tata cara|prosedur|sop",
+    "Kewajiban: menjaga keselamatan diri & orang lain|diri|orang lain",
+    "Kewajiban: memakai & merawat APD|apd|alat pelindung",
+    "Kewajiban: memberi keterangan benar kepada IT/KTT|keterangan|inspektur",
+    "Kewajiban: melaporkan kecelakaan|melaporkan|lapor"
+   ],
+   "src": ""
+  },
+  {
+   "id": "es189",
+   "m": 0,
+   "q": "Sebutkan klasifikasi (kelas) api beserta contohnya, dan jelaskan tindakan pengawas bila menemukan kebakaran di area kerja!",
+   "model": "Kelas A: bahan padat (kayu, kertas, plastik, karet). Kelas B: cairan dan gas mudah terbakar (minyak, solar, oli, cat, gas). Kelas C: peralatan listrik bertegangan. Kelas D: logam (magnesium, aluminium, titanium). Tindakan: padamkan dengan APAR yang sesuai bila mampu; bunyikan alarm dan lakukan emergency call dengan menyebut lokasi, apa yang terbakar, dan potensi kerugian; lapor atasan; evakuasi pekerja ke titik kumpul dan lakukan absensi.",
+   "need": 6,
+   "k": [
+    "Kelas A: bahan padat|kelas a|padat|kayu|kertas",
+    "Kelas B: cairan & gas|kelas b|cair|minyak|solar|gas",
+    "Kelas C: listrik bertegangan|kelas c|listrik",
+    "Kelas D: logam|kelas d|logam|magnesium",
+    "Padamkan bila mampu (APAR)|padamkan|apar|memadamkan",
+    "Bunyikan alarm/emergency call|alarm|emergency|darurat",
+    "Informasikan lokasi & apa yang terbakar|lokasi|apa yang terbakar",
+    "Evakuasi ke titik kumpul|evakuasi|titik kumpul|berkumpul",
+    "Absen karyawan|absen|hitung"
+   ],
+   "src": ""
+  },
+  {
+   "id": "es190",
+   "m": 0,
+   "q": "Jelaskan pengertian Keselamatan Pertambangan, Keselamatan dan Kesehatan Kerja (K3) Pertambangan, dan Keselamatan Operasional Pertambangan!",
+   "model": "Keselamatan Pertambangan: segala kegiatan yang meliputi pengelolaan K3 pertambangan dan keselamatan operasional pertambangan. K3 Pertambangan: segala kegiatan untuk menjamin dan melindungi pekerja tambang agar selamat dan sehat melalui pengelolaan keselamatan kerja, kesehatan kerja, lingkungan kerja, dan sistem manajemen K3. Keselamatan Operasional Pertambangan: segala kegiatan untuk menjamin dan melindungi operasional tambang yang aman, efisien, dan produktif melalui pengelolaan sistem dan pelaksanaan pemeliharaan/perawatan sarana, prasarana, instalasi dan peralatan pertambangan, pengamanan instalasi, kelayakan sarana/prasarana/instalasi/peralatan, kompetensi tenaga teknik, dan evaluasi laporan hasil kajian teknis pertambangan.",
+   "need": 6,
+   "k": [
+    "Keselamatan pertambangan = K3 + KO|keselamatan operasional|keselamatan operasi",
+    "Menjamin pekerja selamat & sehat|selamat dan sehat|melindungi pekerja",
+    "Keselamatan, kesehatan & lingkungan kerja|lingkungan kerja|kesehatan kerja",
+    "Sistem manajemen K3|sistem manajemen|smk3",
+    "Operasional aman, efisien, produktif|efisien|produktif",
+    "Pemeliharaan/perawatan|pemeliharaan|perawatan",
+    "Sarana, prasarana, instalasi, peralatan|instalasi|sarana|prasarana",
+    "Kompetensi tenaga teknik|kompetensi",
+    "Evaluasi kajian teknis|kajian teknis|kajian"
+   ],
+   "src": "POP 2023"
+  },
+  {
+   "id": "es191",
+   "m": 0,
+   "q": "Sebutkan kriteria kecelakaan tambang dan jelaskan penggolongan cidera akibat kecelakaan tambang!",
+   "model": "Kriteria kecelakaan tambang: 1) Benar-benar terjadi; 2) Mengakibatkan cidera pekerja tambang atau orang yang diberi izin oleh KTT/PTL; 3) Akibat kegiatan usaha pertambangan atau pengolahan dan/atau pemurnian atau kegiatan penunjang lainnya; 4) Pada jam kerja korban; 5) Dalam wilayah kegiatan usaha pertambangan atau wilayah proyek. Penggolongan cidera: Cidera ringan – tidak mampu bekerja lebih dari 1 hari dan kurang dari 3 minggu. Cidera berat – sama dengan atau lebih dari 3 minggu, cacat tetap, retak tulang (lengan, kaki, kepala, punggung, pinggul), pendarahan dalam/pingsan kurang oksigen, persendian lepas. Mati – pekerja tambang meninggal akibat kecelakaan tersebut.",
+   "need": 8,
+   "k": [
+    "Benar-benar terjadi|benar benar terjadi|benar terjadi",
+    "Mengakibatkan cidera|cidera|cedera",
+    "Akibat kegiatan usaha pertambangan|kegiatan usaha|kegiatan pertambangan|kegiatan penunjang",
+    "Pada jam kerja|jam kerja",
+    "Di wilayah kegiatan/proyek|wilayah",
+    "Cidera ringan|cidera ringan|cedera ringan|ringan",
+    "Ringan: >1 hari s/d <3 minggu|1 hari|kurang dari 3 minggu",
+    "Cidera berat|cidera berat|cedera berat|berat",
+    "Berat: ≥3 minggu/cacat tetap/retak tulang|cacat tetap|retak tulang|lebih 3 minggu|3 minggu",
+    "Mati|mati|meninggal"
+   ],
+   "src": "POP 2023"
+  },
+  {
+   "id": "es192",
+   "m": 1,
+   "q": "Apa yang harus dilakukan seorang pengawas agar tanggung jawabnya menjadi terukur (akuntabel)? Sebutkan langkah-langkahnya!",
+   "model": "1) Merinci tahapan pekerjaan pengawasan K3; 2) membuat jadwal pengawasan; 3) menentukan waktu/lamanya pengawasan; 4) membuat petunjuk (guidelines) pengawasan; 5) menentukan aspek yang wajib diperiksa (checklist); 6) menentukan daerah yang diawasi; 7) mengevaluasi kuantitas pengawasan, daftar hadir, dan persentase ketaatan K3; 8) menentukan penanggung jawab; 9) menentukan standar evaluasi; 10) membuat laporan dan arsip.",
+   "need": 6,
+   "k": [
+    "Merinci tahapan pekerjaan pengawasan|merinci|rinci|tahapan",
+    "Membuat jadwal pengawasan|jadwal",
+    "Menentukan waktu/lamanya pengawasan|waktu|lamanya",
+    "Membuat petunjuk (guidelines)|petunjuk|guideline|pedoman",
+    "Menentukan aspek wajib diperiksa (checklist)|checklist|ceklis|daftar periksa",
+    "Menentukan daerah yang diawasi|daerah|area",
+    "Evaluasi kuantitas & persentase ketaatan|evaluasi|daftar hadir|prosentase|persentase|ketaatan",
+    "Menentukan penanggung jawab|penanggung jawab|siapa",
+    "Menentukan standar evaluasi|standar",
+    "Pelaporan & arsip|laporan|arsip"
+   ],
+   "src": ""
+  },
+  {
+   "id": "es193",
+   "m": 1,
+   "q": "Jelaskan langkah-langkah pemeriksaan safety harian yang dilakukan pengawas!",
+   "model": "1) Pada awal gilir kerja pengawas melaksanakan inspeksi umum di area kerja meliputi jalan masuk, peralatan, area kerja, pemahaman SOP, serta tindakan terhadap KTA dan TTA; 2) pengawas mengisi lembar checklist pemeriksaan safety harian; 3) checklist diperiksa dan ditandatangani atasan; 4) departemen membuat file pemeriksaan.",
+   "need": 6,
+   "k": [
+    "Awal gilir kerja/shift|awal gilir|awal shift|awal kerja|sebelum bekerja",
+    "Inspeksi umum area kerja|inspeksi|area kerja",
+    "Jalan masuk|jalan masuk|akses",
+    "Peralatan|peralatan|alat",
+    "Pemahaman SOP|sop|prosedur",
+    "Tindakan terhadap KTA|kta|kondisi tidak aman",
+    "Tindakan terhadap TTA|tta|tindakan tidak aman",
+    "Mengisi checklist|checklist|ceklis|daftar periksa|lembar",
+    "Ditandatangani atasan|atasan|tanda tangan|ditandatangani",
+    "Diarsipkan departemen|file|arsip|dokumentasi"
+   ],
+   "src": ""
+  },
+  {
+   "id": "es194",
+   "m": 1,
+   "q": "Jelaskan 3 (tiga) orientasi kepemimpinan seorang pengawas beserta penerapannya!",
+   "model": "1) Production oriented – menggerakkan bawahan bekerja produktif: memahami latar belakang karyawan, perencanaan dan pengawasan kerja, pekerjaan diorganisir dan dikontrol, laporan dibuat dengan baik. 2) Employee oriented – memperhatikan bawahan, delegasi, menjadi pembimbing/instruktur, menjaga hubungan dengan atasan dan rekan. 3) Safety oriented – memahami prinsip dasar K3, kebijakan K3, serta tanggung jawab K3 manajemen dan pengawasan, karena produksi tinggi tanpa keselamatan dinilai buruk.",
+   "need": 4,
+   "k": [
+    "Production oriented|production|produksi",
+    "Perencanaan, pengorganisasian, kontrol|perencanaan|diorganisir|dikontrol|laporan",
+    "Employee oriented|employee|karyawan|bawahan",
+    "Delegasi/pembimbing|delegasi|pembimbing|advisor|instruktur",
+    "Safety oriented|safety oriented|keselamatan",
+    "Kebijakan & tanggung jawab K3|kebijakan|philosophy|filosofi|tanggung jawab"
+   ],
+   "src": ""
+  },
+  {
+   "id": "es195",
+   "m": 1,
+   "q": "Sebutkan tugas dan tanggung jawab Pengawas Operasional sesuai Kepmen ESDM No. 1827 K/30/MEM/2018, serta jelaskan kedudukan pengawas dan pengertian tanggung jawab!",
+   "model": "Mengacu Kepmen 1827: 1) Bertanggung jawab kepada KTT/PTL untuk keselamatan dan kesehatan semua pekerja tambang yang menjadi bawahannya; 2) Melaksanakan inspeksi, pemeriksaan dan pengujian; 3) Bertanggung jawab kepada KTT/PTL atas keselamatan, kesehatan dan kesejahteraan dari semua orang yang ditugaskan kepadanya; 4) Membuat dan menandatangani laporan pemeriksaan, inspeksi dan pengujian. Pengawas adalah penghubung antara pihak manajemen dengan pekerja/bawahan, yaitu First Line Supervisor yang bertanggung jawab atas ditaatinya peraturan perundang-undangan K3 di wilayah tanggung jawabnya. Tanggung jawab adalah keadaan/kewajiban yang harus dilaksanakan dan dipertanggungjawabkan terhadap atasan, dan kewajiban tersebut belum terinci.",
+   "need": 6,
+   "k": [
+    "Bertanggung jawab kepada KTT/PTL|ktt|ptl",
+    "Keselamatan & kesehatan pekerja bawahan|keselamatan dan kesehatan|keselamatan kesehatan|bawahan",
+    "Inspeksi, pemeriksaan & pengujian|inspeksi|pemeriksaan|pengujian",
+    "Kesejahteraan orang yang ditugaskan|kesejahteraan",
+    "Membuat & menandatangani laporan|laporan|menandatangani",
+    "Penghubung manajemen dan pekerja|penghubung|mediator",
+    "First line supervisor / penanggung jawab ditaatinya peraturan K3|first line|ditaatinya|peraturan",
+    "Tanggung jawab = kewajiban belum terinci|belum terinci|dipertanggung jawabkan|dipertanggungjawabkan"
+   ],
+   "src": "POP 2023"
+  },
+  {
+   "id": "es196",
+   "m": 2,
+   "q": "Jelaskan tahapan persiapan, pelaksanaan, serta pelaporan dan tindak lanjut sebuah pertemuan kelompok (safety talk)!",
+   "model": "Persiapan: memilih topik (yang dikuasai, peraturan baru, rekomendasi yang belum selesai, kecelakaan yang baru terjadi), menentukan agenda, menyiapkan fasilitas. Pelaksanaan: pembukaan → ceramah dan diskusi → penutup/kesimpulan. Setelahnya: membuat laporan hasil pertemuan dan mendistribusikannya, menganalisa pelaksanaan pertemuan, dan menindaklanjuti hasil pertemuan.",
+   "need": 7,
+   "k": [
+    "Pemilihan topik|topik",
+    "Penentuan agenda|agenda",
+    "Fasilitas pertemuan|fasilitas|tempat|alat bantu",
+    "Pembukaan|pembukaan|salam",
+    "Ceramah & diskusi|ceramah|diskusi|presentasi",
+    "Penutup|penutup|kesimpulan|rangkuman",
+    "Membuat & mendistribusikan laporan|laporan",
+    "Menganalisa pelaksanaan|analisa|analisis|evaluasi",
+    "Menindaklanjuti hasil|tindak lanjut|menindaklanjuti"
+   ],
+   "src": ""
+  },
+  {
+   "id": "es197",
+   "m": 2,
+   "q": "Sebutkan fungsi pertemuan kelompok bagi keselamatan kerja!",
+   "model": "1) Meningkatkan kesadaran dan pemahaman pekerja tentang tugasnya; 2) membantu identifikasi dan analisa masalah; 3) membangun penyelesaian masalah; 4) menstimulasi diterimanya kebijakan, peraturan dan prosedur kerja; 5) mengurangi cidera dan kerusakan; 6) mengurangi produksi rusak dan pengerjaan ulang.",
+   "need": 5,
+   "k": [
+    "Meningkatkan kesadaran & pemahaman|kesadaran|pemahaman",
+    "Identifikasi & analisa masalah|identifikasi|analisa masalah|analisis masalah",
+    "Membangun penyelesaian masalah|penyelesaian|solusi|pemecahan",
+    "Diterimanya kebijakan/peraturan/prosedur|kebijakan|peraturan|prosedur",
+    "Mengurangi cidera & kerusakan|mengurangi cidera|cidera|cedera|kerusakan",
+    "Memperbaiki kualitas/mengurangi pengerjaan ulang|kualitas|pengerjaan ulang|produksi yang rusak"
+   ],
+   "src": ""
+  },
+  {
+   "id": "es198",
+   "m": 2,
+   "q": "Sebutkan 4 (empat) faktor komunikasi yang harus diperhatikan dalam pertemuan kelompok dan jelaskan mengapa alat bantu (gambar/peraga) penting!",
+   "model": "Faktor: 1) hilang di jalan, 2) ketertarikan perasaan, 3) penggunaan, 4) alat bantu. Alat bantu penting karena menurut Magnesen manusia mengingat 10% yang dibaca, 20% didengar, 30% dilihat, 50% dilihat dan didengar, 70% dikatakan, dan 90% dikatakan dan dilakukan.",
+   "need": 4,
+   "k": [
+    "Faktor hilang di jalan|hilang di jalan|hilang",
+    "Faktor ketertarikan perasaan|perasaan|ketertarikan",
+    "Faktor penggunaan|penggunaan",
+    "Faktor alat bantu|alat bantu|peraga|gambar",
+    "Daya ingat (Magnesen)|ingat|90|50|lihat dan dengar"
+   ],
+   "src": ""
+  },
+  {
+   "id": "es199",
+   "m": 2,
+   "q": "Jelaskan kelebihan dan kekurangan metode ceramah dalam pertemuan K3, serta bagaimana mengatasi kekurangannya!",
+   "model": "Kelebihan: pembicara dapat mengatur dan mengendalikan pertemuan sehingga waktu tidak molor. Kekurangan: peserta tidak berpartisipasi aktif sehingga cenderung bosan bahkan mengantuk. Diatasi dengan menggabungkan ceramah dan diskusi/tanya jawab serta menggunakan alat bantu seperti foto atau video.",
+   "need": 3,
+   "k": [
+    "Kelebihan: waktu dapat dikendalikan|mengendalikan|mengatur|waktu",
+    "Kekurangan: peserta pasif|pasif|tidak aktif|partisipasi",
+    "Cenderung membosankan/mengantuk|bosan|membosankan|mengantuk",
+    "Diatasi dengan diskusi/tanya jawab|diskusi|tanya jawab|pertanyaan",
+    "Menggunakan alat bantu|alat bantu|peraga|gambar|video|foto"
+   ],
+   "src": ""
+  },
+  {
+   "id": "es200",
+   "m": 3,
+   "q": "Jelaskan pengendalian kecelakaan yang dapat diterapkan pada tahap pra kontak, kontak, dan pasca kontak!",
+   "model": "Pra kontak: leadership & administrasi, komunikasi/meeting, training, identifikasi bahaya, inspeksi terencana, evaluasi program, prosedur kerja. Kontak: mengurangi energi/benturan dengan pengaman, pembatas, guard, dan APD. Pasca kontak: tanggap darurat, rescue & first aid, pengendalian kebakaran/ledakan, rehabilitasi, perbaikan pencegahan, klaim asuransi, komunikasi kecelakaan.",
+   "need": 6,
+   "k": [
+    "Pra kontak|pra kontak|sebelum",
+    "Kepemimpinan & administrasi|leadership|kepemimpinan|administrasi",
+    "Pelatihan|training|pelatihan",
+    "Inspeksi terencana|inspeksi",
+    "Identifikasi bahaya/prosedur kerja|identifikasi bahaya|prosedur",
+    "Saat kontak: pembatas/pelindung|apd|pelindung|pembatas|barrier|pengaman|guard",
+    "Pasca kontak|pasca kontak|setelah",
+    "Rescue & P3K|p3k|first aid|pertolongan|rescue",
+    "Tanggap darurat/kebakaran|emergency|darurat|kebakaran",
+    "Rehabilitasi/klaim asuransi|rehabilitasi|asuransi|klaim"
+   ],
+   "src": ""
+  },
+  {
+   "id": "es201",
+   "m": 3,
+   "q": "Terdapat 2 metode pengumpulan data/bukti kecelakaan: 4P dan 4W+1H. Jelaskan!",
+   "model": "4P: Position (posisi orang, alat, material saat kejadian), People (orang yang terlibat/saksi), Part (bagian/peralatan yang terlibat), Paper (dokumen: SOP, izin, catatan perawatan, pelatihan). 4W+1H: Who (siapa), What (apa yang terjadi), When (kapan), Where (di mana), How (bagaimana kejadiannya).",
+   "need": 8,
+   "k": [
+    "Position|position|posisi",
+    "People|people|orang|saksi",
+    "Part|part|bagian|peralatan",
+    "Paper|paper|dokumen|catatan",
+    "Who|who|siapa",
+    "What|what|apa",
+    "When|when|kapan",
+    "Where|where|dimana|di mana",
+    "How|how|bagaimana"
+   ],
+   "src": ""
+  },
+  {
+   "id": "es202",
+   "m": 3,
+   "q": "Sebutkan biaya-biaya yang harus dikeluarkan akibat terjadinya kecelakaan dan jelaskan teori gunung es!",
+   "model": "Biaya langsung: pengobatan medis dan ganti rugi/kompensasi (yang diasuransikan). Biaya tidak langsung: kerusakan peralatan, material dan produk, terhentinya produksi, biaya hukum, fasilitas darurat, waktu penyelidikan, upah untuk waktu hilang, pekerja pengganti/pelatihan, lembur, hilangnya bisnis dan nama baik. Teori gunung es: biaya langsung hanya puncak yang terlihat; biaya tidak langsung di bawah permukaan jauh lebih besar.",
+   "need": 6,
+   "k": [
+    "Biaya langsung|biaya langsung|langsung",
+    "Biaya tidak langsung|tidak langsung",
+    "Pengobatan/ganti rugi|pengobatan|medis|ganti rugi|kompensasi",
+    "Kerusakan alat/material|kerusakan",
+    "Gangguan/hilang produksi|produksi",
+    "Upah lembur/pekerja pengganti|lembur|pengganti|melatih",
+    "Biaya hukum/nama baik|hukum|legal|nama baik|reputasi",
+    "Gunung es: biaya tak langsung jauh lebih besar|gunung es|iceberg|lebih besar|tidak terlihat"
+   ],
+   "src": ""
+  },
+  {
+   "id": "es203",
+   "m": 3,
+   "q": "Dalam investigasi kecelakaan dilakukan wawancara saksi. Jelaskan perbedaan saksi langsung dan saksi tidak langsung, serta teknik wawancara saksi yang benar!",
+   "model": "Saksi langsung adalah orang (termasuk korban) yang terlibat atau berada di lokasi dan melihat kejadian. Saksi tidak langsung tidak melihat kejadian tetapi berhubungan dengan pekerjaan tersebut, misalnya atasan korban atau ahli peralatan. Teknik: wawancara satu per satu secara terpisah, ingatkan maksud dan tujuan, gunakan pertanyaan terbuka (apa, bagaimana, mengapa), tanyakan apa yang dilihat/didengar dan hindari opini, jangan memotong, catat informasi penting, cek ulang pemahaman, lalu hasil wawancara dibaca ulang dan ditandatangani.",
+   "need": 5,
+   "k": [
+    "Saksi langsung: melihat/berada di lokasi|melihat|berada di lokasi|termasuk korban|korban",
+    "Saksi tidak langsung: tidak melihat namun terkait|tidak melihat|atasan|ahli",
+    "Wawancara satu per satu/terpisah|satu per satu|terpisah|sendiri",
+    "Pertanyaan terbuka|terbuka|apa|bagaimana|mengapa",
+    "Hindari opini/tidak memotong|opini|memotong",
+    "Catat & cek ulang|catat|cek ulang|ulang",
+    "Ditandatangani saksi|tanda tangan|ditandatangani|berita acara"
+   ],
+   "src": ""
+  },
+  {
+   "id": "es204",
+   "m": 3,
+   "q": "Jelaskan mengapa keadaan tempat kecelakaan dan peralatan yang rusak tidak boleh diubah atau diperbaiki sebelum penyelidikan, dan bagaimana mengamankan lokasi kecelakaan!",
+   "model": "Agar data dan bukti kecelakaan tidak berubah atau hilang sehingga tim investigasi dapat menganalisis penyebab secara akurat; pengecualiannya hanya untuk memberikan pertolongan. Pengamanan lokasi: pasang barikade/pita pembatas, pasang tanda dilarang masuk kecuali petugas, lokasi dijaga, posisi peralatan tidak diubah, catat cuaca dan kondisi lokasi, lakukan dokumentasi foto dari berbagai sudut dan buat sketsa, kumpulkan barang bukti dan beri label.",
+   "need": 4,
+   "k": [
+    "Agar bukti/fakta tidak hilang atau berubah|bukti|fakta|tidak berubah|tidak hilang",
+    "Agar analisis penyebab akurat|penyebab|analisa|analisis",
+    "Kecuali untuk pertolongan|pertolongan|menolong",
+    "Pasang barikade/police line|barikade|police line|pembatas|pita",
+    "Tanda dilarang masuk & dijaga|dilarang masuk|dijaga|pengaman|security",
+    "Dokumentasi/foto/sketsa|foto|dokumentasi|sketsa|kamera"
+   ],
+   "src": ""
+  },
+  {
+   "id": "es205",
+   "m": 3,
+   "q": "Jelaskan penyebab langsung dan penyebab dasar kecelakaan menurut teori domino (loss causation model)!",
+   "model": "Urutan domino: Sistem kontrol (kurangnya pengawasan) → Faktor manusia & pekerjaan → Tindakan & kondisi tidak aman → Kecelakaan → Cidera/kerusakan → Biaya. Penyebab dasar: faktor manusia/personal (pribadi) dan faktor pekerjaan. Penyebab langsung: tindakan tidak aman (unsafe acts) dan kondisi tidak aman (unsafe conditions).",
+   "need": 4,
+   "k": [
+    "Tindakan tidak aman|tindakan tidak aman|tta|unsafe act",
+    "Kondisi tidak aman|kondisi tidak aman|kta|unsafe condition",
+    "Faktor manusia/pribadi|faktor manusia|faktor pribadi|personal",
+    "Faktor pekerjaan|faktor pekerjaan|job",
+    "Urutan domino: sistem kontrol → kecelakaan → cidera → biaya|sistem kontrol|kurangnya pengawasan|lack of control|biaya|kerusakan"
+   ],
+   "src": "POP 2023"
+  },
+  {
+   "id": "es206",
+   "m": 4,
+   "q": "Sebutkan minimal 5 (lima) tipe bahaya utama yang ada di area kerja Anda dan berikan contohnya masing-masing!",
+   "model": "Contoh: Kimia – debu batubara, gas buang, fume las; Fisik – kebisingan, getaran, panas, radiasi; Biologi – serangga, ular, virus; Ergonomi – mengangkat beban, gerakan berulang, posisi membungkuk; Mekanis – titik jepit, bagian berputar, pemotongan; Lingkungan sekitar – jalan licin, kemiringan, cuaca buruk, longsor; Psikososial – pola gilir kerja, intimidasi; Tingkah laku – overconfident, tidak patuh; Kelistrikan – kabel, panel listrik, grounding.",
+   "need": 5,
+   "k": [
+    "Bahaya kimia|kimia|debu|gas|fume|uap",
+    "Bahaya fisik|fisik|bising|getaran|radiasi|suhu",
+    "Bahaya biologi|biologi|virus|bakteri|serangga|binatang",
+    "Bahaya ergonomi|ergonomi|berulang|membungkuk|mengangkat",
+    "Bahaya mekanis|mekanis|jepit|berputar|pemotongan",
+    "Bahaya lingkungan sekitar|licin|kemiringan|cuaca|longsor",
+    "Bahaya psikososial|psikososial|intimidasi|trauma|shift",
+    "Bahaya tingkah laku|tingkah laku|perilaku|overconfident|sok jago",
+    "Bahaya kelistrikan|listrik|kabel|panel"
+   ],
+   "src": ""
+  },
+  {
+   "id": "es207",
+   "m": 4,
+   "q": "Jelaskan apa yang dimaksud dengan risiko sisa (residual risk), berikan contohnya, dan bagaimana cara mengendalikannya!",
+   "model": "Risiko sisa adalah risiko yang tertinggal atau masih ada walaupun sudah diupayakan untuk dihilangkan, diminimalkan, atau dikendalikan. Contoh: suara bising dan debu yang tetap ada meskipun sudah dipasang peredam dan penyiraman. Pengendaliannya dengan APD (ear plug, masker) sebagai langkah terakhir, ditambah pemantauan, prosedur, dan pelatihan.",
+   "need": 3,
+   "k": [
+    "Risiko yang masih tertinggal|tertinggal|masih ada|tersisa",
+    "Walaupun sudah dikendalikan|sudah dikendalikan|walaupun|meskipun",
+    "Contoh: bising/debu yang masih ada|bising|debu|contoh",
+    "Dikendalikan dengan APD|apd|alat pelindung",
+    "Pemantauan/administratif|pantau|monitoring|prosedur|pelatihan"
+   ],
+   "src": ""
+  },
+  {
+   "id": "es208",
+   "m": 4,
+   "q": "Jelaskan pengertian bahaya dan risiko, serta perbedaan bahaya dan risiko keselamatan dengan bahaya dan risiko kesehatan!",
+   "model": "Bahaya adalah segala sesuatu yang berpotensi menyebabkan kerugian (cidera pada manusia, kerusakan pada alat/proses/lingkungan sekitar). Risiko adalah kemungkinan mendapatkan kerugian dari suatu bahaya. Bahaya dan risiko keselamatan: sumber bahaya yang berpotensi menyebabkan cidera manusia atau kerusakan pada lingkungan sekitar, permesinan/peralatan, atau proses. Bahaya dan risiko kesehatan: sumber bahaya yang berpotensi menyebabkan sakit atau gangguan kesehatan manusia.",
+   "need": 6,
+   "k": [
+    "Bahaya = berpotensi menyebabkan kerugian|berpotensi|potensi",
+    "Risiko = kemungkinan mendapat kerugian|kemungkinan",
+    "Kerugian|kerugian",
+    "Cidera manusia|cidera|cedera",
+    "Kerusakan alat/proses/lingkungan|kerusakan",
+    "Risiko keselamatan|keselamatan",
+    "Risiko kesehatan: sakit/gangguan kesehatan|sakit|gangguan kesehatan"
+   ],
+   "src": "POP 2023"
+  },
+  {
+   "id": "es209",
+   "m": 4,
+   "q": "Sebutkan urutan hirarki pengendalian bahaya dan risiko!",
+   "model": "1) Eliminasi; 2) Substitusi; 3) Engineering control (rekayasa); 4) Administratif control; 5) Alat Pelindung Diri (APD).",
+   "need": 5,
+   "k": [
+    "Eliminasi|eliminasi",
+    "Substitusi|substitusi",
+    "Engineering control|engineering|rekayasa",
+    "Administratif control|administratif|administrasi",
+    "Alat Pelindung Diri|apd|alat pelindung diri"
+   ],
+   "src": "POP 2023"
+  },
+  {
+   "id": "es210",
+   "m": 4,
+   "q": "Jelaskan faktor kekerapan (frequency), keparahan (severity), dan kemungkinan (probability) dalam penilaian risiko, serta rumus menentukan nilai risiko!",
+   "model": "Faktor kekerapan (frequency): menentukan tingkat keseringan terjadinya kecelakaan. Faktor keparahan (severity): menentukan tingkat keparahan akibat kecelakaan. Faktor kemungkinan (probability): menentukan tingkat kemungkinan terjadinya kecelakaan. Rumus: RISIKO = Frequency + Severity + Probability.",
+   "need": 4,
+   "k": [
+    "Kekerapan: tingkat keseringan|kekerapan|frequency|keseringan",
+    "Keparahan: tingkat keparahan|keparahan|severity",
+    "Kemungkinan: tingkat kemungkinan|kemungkinan|probability|probabilitas",
+    "Risiko = F + S + P|frequency severity probability|f s p|dijumlah|penjumlahan|ditambah"
+   ],
+   "src": "POP 2023"
+  },
+  {
+   "id": "es211",
+   "m": 5,
+   "q": "Apa yang dimaksud dengan reklamasi, pascatambang, dan pascaoperasi?",
+   "model": "Reklamasi: kegiatan sepanjang tahapan usaha pertambangan untuk menata, memulihkan, dan memperbaiki kualitas lingkungan dan ekosistem agar berfungsi kembali sesuai peruntukannya. Pascatambang: kegiatan terencana, sistematis, dan berlanjut setelah akhir sebagian/seluruh kegiatan usaha pertambangan untuk memulihkan fungsi lingkungan alam dan fungsi sosial. Pascaoperasi: kegiatan serupa setelah berakhirnya kegiatan pengolahan dan/atau pemurnian.",
+   "need": 6,
+   "k": [
+    "Sepanjang tahapan usaha|sepanjang",
+    "Menata/memulihkan/memperbaiki|menata|memulihkan|memperbaiki",
+    "Kualitas lingkungan & ekosistem|ekosistem|kualitas lingkungan",
+    "Sesuai peruntukan|peruntukan",
+    "Setelah akhir kegiatan usaha|setelah|akhir sebagian|berakhir",
+    "Fungsi lingkungan & sosial|sosial",
+    "Pengolahan/pemurnian (pascaoperasi)|pengolahan|pemurnian"
+   ],
+   "src": ""
+  },
+  {
+   "id": "es212",
+   "m": 5,
+   "q": "Sebutkan minimal 5 (lima) peraturan perundangan yang berkaitan dengan perlindungan dan pengelolaan lingkungan pertambangan!",
+   "model": "UU No. 32/2009 (PPLH); UU No. 3/2020 (Minerba); UU No. 5/1990 (Konservasi SDA Hayati); UU No. 17/2019 (Sumber Daya Air); PP No. 78/2010 (Reklamasi & Pascatambang); PP No. 22/2021 (Penyelenggaraan PPLH); PP No. 101/2014 (Pengelolaan Limbah B3); Permen ESDM No. 26/2018; Kepmen ESDM No. 1827/2018; Permen LH No. 5/2014 (Baku Mutu Air Limbah).",
+   "need": 5,
+   "k": [
+    "UU 32/2009 PPLH|32 tahun 2009|uu 32|pplh",
+    "PP 78/2010 Reklamasi|78 tahun 2010|pp 78",
+    "PP 22/2021|22 tahun 2021|pp 22",
+    "PP 101/2014 Limbah B3|101 tahun 2014|pp 101",
+    "PP 74/2001 B3|74 tahun 2001",
+    "UU 5/1990 Konservasi|5 tahun 1990|konservasi",
+    "UU 17/2019 Sumber Daya Air|17 tahun 2019|sumber daya air",
+    "Permen ESDM 26/2018|26 tahun 2018",
+    "Kepmen ESDM 1827/2018|1827",
+    "UU 3/2020 Minerba|3 tahun 2020|4 tahun 2009",
+    "PP 66/2014 Kesehatan Lingkungan|66 tahun 2014",
+    "Permen LH 5/2014 Baku Mutu Air Limbah|5 tahun 2014|baku mutu",
+    "Permen LHK 4/2021|4 tahun 2021",
+    "PP 27/2012 Izin Lingkungan|27 tahun 2012"
+   ],
+   "src": ""
+  },
+  {
+   "id": "es213",
+   "m": 5,
+   "q": "Jelaskan pengertian air asam tambang serta cara pencegahan dan penanggulangannya!",
+   "model": "Air asam tambang adalah air asam akibat oksidasi mineral sulfida oleh air dan oksigen (mineral sulfida + O₂ + H₂O → H₂SO₄). Pencegahan: kajian geokimia, pengkapsulan (dry cover), perendaman (wet cover), manajemen penempatan batuan penutup, pencampuran material pembentuk asam dengan material basa. Penanggulangan aktif: kapur, soda kaustik; pasif: lahan basah (wetland), open limestone channel.",
+   "need": 6,
+   "k": [
+    "Mineral sulfida|sulfida",
+    "Oksidasi oleh oksigen|oksidasi|oksigen|udara",
+    "Air|air",
+    "Kajian geokimia|geokimia",
+    "Pengkapsulan (dry cover)|dry cover|pengkapsulan|enkapsulasi",
+    "Perendaman (wet cover)|wet cover|perendaman",
+    "Manajemen batuan penutup/pencampuran|batuan penutup|overburden|pencampuran",
+    "Cara aktif: kapur/soda kaustik|kapur|soda kaustik|aktif",
+    "Cara pasif: wetland/limestone|wetland|lahan basah|limestone|pasif"
+   ],
+   "src": ""
+  },
+  {
+   "id": "es214",
+   "m": 5,
+   "q": "Sebutkan upaya perlindungan lingkungan yang ada di area pekerjaan Anda dan jelaskan!",
+   "model": "Contoh: penyiraman jalan untuk pengendalian debu; oil trap di workshop dan lantai kedap; settling pond untuk mengendapkan lumpur; drainase untuk mencegah erosi & sedimentasi; TPS limbah B3; pengelolaan top soil dan reklamasi/revegetasi; kajian geoteknik untuk kestabilan lereng; pengendalian emisi gas buang dan peledakan; pengelolaan air asam tambang.",
+   "need": 5,
+   "k": [
+    "Pengendalian debu|debu|penyiraman|water truck",
+    "Pengelolaan oli/hidrokarbon (oil trap)|oil trap|oli|hidrokarbon|tumpahan",
+    "Kolam pengendap|settling pond|kolam pengendap|lumpur",
+    "Drainase/erosi/sedimentasi|drainase|erosi|sedimentasi",
+    "Limbah B3|b3",
+    "Pemisahan sampah|sampah|organik",
+    "Reklamasi/revegetasi/top soil|reklamasi|revegetasi|top soil|tanah pucuk",
+    "Kestabilan lereng|lereng|geoteknik",
+    "Emisi gas buang|emisi|gas buang",
+    "Air asam tambang|air asam"
+   ],
+   "src": ""
+  },
+  {
+   "id": "es215",
+   "m": 5,
+   "q": "Jelaskan potensi dampak lingkungan akibat kegiatan pertambangan serta komponen lingkungan yang terkena dampaknya!",
+   "model": "Potensi dampak: penurunan kualitas air permukaan dan air tanah; pencemaran udara/debu; penurunan kualitas tanah; perubahan bentang alam; perubahan fungsi dan tata guna lahan; perubahan iklim mikro; gangguan flora, fauna, dan ekosistem; erosi, sedimentasi, dan longsor; gangguan kesehatan masyarakat.",
+   "need": 5,
+   "k": [
+    "Pencemaran/kualitas air|air",
+    "Pencemaran udara/debu|udara|debu",
+    "Pencemaran/penurunan kualitas tanah|tanah",
+    "Perubahan bentang alam|bentang alam|topografi",
+    "Perubahan fungsi/tata guna lahan|fungsi lahan|tata guna|lahan",
+    "Perubahan iklim mikro|iklim mikro|iklim",
+    "Gangguan flora, fauna & ekosistem|flora|fauna|ekosistem|komunitas",
+    "Erosi, sedimentasi, longsor|erosi|sedimentasi|longsor",
+    "Kesehatan masyarakat|masyarakat|kesehatan"
+   ],
+   "src": ""
+  },
+  {
+   "id": "es216",
+   "m": 5,
+   "q": "Jelaskan cara pemilahan sampah di area kerja tambang untuk sampah non-B3 dan sampah/limbah B3!",
+   "model": "Sampah non-B3: dikumpulkan dengan cara dipisahkan berdasarkan karakteristiknya seperti plastik, kertas, kayu, dan metal scrap, masing-masing ditempatkan tersendiri. Sampah/limbah B3: dipisahkan antara B3 padat dan B3 cair serta dikumpulkan pada tempat khusus (TPS limbah B3) yang sesuai dengan regulasi perundang-undangan.",
+   "need": 6,
+   "k": [
+    "Sampah non-B3|non b3",
+    "Pemisahan sesuai karakteristik|karakteristik|pemisahan|dipisah",
+    "Plastik|plastik|plastic",
+    "Kertas|kertas",
+    "Kayu|kayu",
+    "Metal scrap|metal|scrap|logam|besi",
+    "B3 padat|padat",
+    "B3 cair|cair",
+    "Tempat khusus/TPS|tps|tempat khusus|tempat penampungan",
+    "Sesuai regulasi|regulasi|peraturan|perundang"
+   ],
+   "src": "POP 2023"
+  },
+  {
+   "id": "es217",
+   "m": 6,
+   "q": "Jelaskan perbedaan inspeksi terencana dan inspeksi tidak terencana!",
+   "model": "Inspeksi tidak terencana: hanya memeriksa KTA, hampir semua TTA lepas dari pengamatan, KTA penting terlewat, perhatian lebih pada produksi, pencatatan jarang, perbaikan tidak mendasar. Inspeksi terencana: daerah, kondisi/tindakan, kekerapan dan perlengkapan yang diinspeksi diketahui; dilakukan khusus sehingga menyeluruh; ada pencatatan; perbaikan dan pencegahan sampai ke penyebab dasar.",
+   "need": 5,
+   "k": [
+    "Inspeksi tidak terencana|tidak terencana",
+    "Inspeksi terencana|terencana",
+    "Hanya memeriksa KTA|kta|kondisi tidak aman",
+    "TTA lepas dari pengamatan|tta|tindakan tidak aman",
+    "Pencatatan|pencatatan|dicatat|catatan",
+    "Perbaikan sampai penyebab dasar|penyebab dasar|mendasar",
+    "Area/objek/kekerapan diketahui|menyeluruh|checklist|jadwal|diketahui|kekerapan",
+    "Perhatian lebih pada produksi|produksi"
+   ],
+   "src": ""
+  },
+  {
+   "id": "es218",
+   "m": 6,
+   "q": "Sebutkan 5 (lima) objek pengamatan dalam inspeksi dan contoh hal yang diperiksa pada masing-masing objek!",
+   "model": "1) APD – apakah dipakai dan dipakai dengan benar; 2) Posisi seseorang – risiko terbentur, terjepit, jatuh, panas/dingin, terhirup, tersengat listrik, memforsir tenaga; 3) Reaksi seseorang – membetulkan APD, mengubah posisi, menghentikan pekerjaan saat pengawas datang; 4) Perkakas dan peralatan – sesuai pekerjaan, digunakan dengan benar, kondisinya aman; 5) Tata cara/prosedur kerja – apakah memadai, sudah ditetapkan dan dimengerti, serta diikuti dan dipertahankan.",
+   "need": 5,
+   "k": [
+    "Alat Pelindung Diri|apd|alat pelindung",
+    "Posisi seseorang|posisi|terjepit|terbentur|jatuh",
+    "Reaksi seseorang|reaksi|membetulkan|merubah|mengubah",
+    "Perkakas & peralatan|perkakas|peralatan|alat",
+    "Tata cara/prosedur kerja|prosedur|tata cara|sop|standar",
+    "Contoh pemeriksaan: sesuai/benar/aman|sesuai|benar|aman|kondisi"
+   ],
+   "src": ""
+  },
+  {
+   "id": "es219",
+   "m": 6,
+   "q": "Bagaimana tindak lanjut temuan hasil inspeksi?",
+   "model": "Temuan ditindaklanjuti langsung di lokasi, disampaikan kepada atasan untuk memonitor tindak lanjut, dibahas dalam rapat komite K3, dan KTT dapat mengingatkan/menegur bila tidak ada tindak lanjut. Penanggung jawab area wajib melakukan evaluasi penyimpangan, tindakan perbaikan/koreksi, dan melaporkan perkembangan. Pengawas juga memberi pujian/penghargaan, perintah kerja/peringatan, dan memantau pelaksanaan.",
+   "need": 5,
+   "k": [
+    "Langsung di lokasi|langsung|di lokasi|dilokasi",
+    "Disampaikan ke atasan|atasan",
+    "Dibahas di rapat komite K3|rapat|komite|pertemuan",
+    "KTT memberi teguran|ktt|teguran",
+    "Evaluasi penyimpangan|evaluasi",
+    "Tindakan perbaikan/koreksi|perbaikan|koreksi",
+    "Melaporkan perkembangan|perkembangan|kemajuan",
+    "Pujian & penghargaan|pujian|penghargaan"
+   ],
+   "src": ""
+  },
+  {
+   "id": "es220",
+   "m": 6,
+   "q": "Dalam teknik inspeksi, jelaskan apa yang dimaksud pengamatan total dan siklus pengamatan!",
+   "model": "Pengamatan total: menggunakan seluruh panca indera – melihat, mendengar, mencium, meraba, merasakan. Siklus pengamatan: memutuskan → berhenti → mengamati → bertindak → melaporkan.",
+   "need": 9,
+   "k": [
+    "Melihat|melihat",
+    "Mendengar|mendengar",
+    "Mencium|mencium",
+    "Meraba|meraba",
+    "Merasakan|merasakan",
+    "Memutuskan|memutuskan",
+    "Berhenti|berhenti",
+    "Mengamati|mengamati",
+    "Bertindak|bertindak",
+    "Melaporkan|melaporkan"
+   ],
+   "src": "POP 2023"
+  },
+  {
+   "id": "es221",
+   "m": 7,
+   "q": "Sebutkan dan jelaskan langkah-langkah membuat JSA serta jenis pekerjaan yang harus dibuatkan JSA!",
+   "model": "1) Memilih pekerjaan – prioritas pekerjaan kritis, yaitu tugas baru atau pekerjaan dengan kekerapan, peluang, dan keparahan kecelakaan tinggi; 2) Menguraikan langkah pekerjaan secara berurutan; 3) Mengidentifikasi bahaya pada setiap langkah; 4) Mengendalikan bahaya dengan tindakan pencegahan mengikuti hirarki kontrol.",
+   "need": 4,
+   "k": [
+    "Memilih pekerjaan|memilih pekerjaan|pilih pekerjaan|memilih",
+    "Menguraikan langkah pekerjaan|menguraikan|uraian|langkah",
+    "Identifikasi bahaya|identifikasi|bahaya",
+    "Mengendalikan bahaya|mengendalikan|pengendalian|pencegahan",
+    "Pekerjaan kritis/tugas baru|kritis|tugas baru|berisiko tinggi|keparahan"
+   ],
+   "src": ""
+  },
+  {
+   "id": "es222",
+   "m": 7,
+   "q": "Buat JSA sederhana untuk pekerjaan mengganti roda Light Vehicle (LV) yang kempes di jalan tambang!",
+   "model": "1) Menyiapkan dongkrak, ganjal, kunci roda, balok – tangan terkilir → angkat dengan benar, pakai APD. 2) Memarkir kendaraan & mematikan engine – kendaraan bergerak sendiri → parkir aman, rem parkir, gigi 1, ganjal roda; tertabrak kendaraan lain → safety cone/segitiga; engine dihidupkan orang lain → cabut kunci, out of service tag. 3) Menyiapkan roda serep – pinggang terkilir → teknik angkat manual, minta bantuan bila >20 kg. 4) Melepas & memasang roda – tertimpa kendaraan → cek dongkrak & SWL, pasang stand dan balok; ban memutar → kendorkan nut sebelum didongkrak; ban lepas → kencangkan dengan torque wrench. 5) Mengamankan area & mengoperasikan kembali – bersihkan & simpan peralatan, cek lalu lintas depan-belakang.",
+   "need": 7,
+   "k": [
+    "Menyiapkan peralatan|menyiapkan|persiapan",
+    "Memarkir di tempat aman|memarkir|parkir",
+    "Rem parkir|rem parkir|rem tangan",
+    "Ganjal roda|ganjal",
+    "Safety cone/segitiga|safety cone|segitiga|cone",
+    "Cabut kunci & out of service tag|kunci kontak|out of service|tag",
+    "Dongkrak layak & SWL|dongkrak|swl",
+    "Kendorkan nut sebelum didongkrak|kendorkan|kendurkan",
+    "Kencangkan dengan torque wrench|torque|torsi|kencangkan",
+    "APD|apd|helm|sepatu|sarung tangan|kaos tangan|kacamata",
+    "Bahaya terjepit/tertimpa/terkilir|terjepit|tertimpa|terkilir",
+    "Housekeeping|housekeeping|merapikan|bersihkan|simpan"
+   ],
+   "src": ""
+  },
+  {
+   "id": "es223",
+   "m": 7,
+   "q": "Sebutkan aturan penulisan JSA yang benar!",
+   "model": "1) Langkah kerja ditulis dengan awalan 'Me-'; 2) urutan bahaya disusun dari risiko paling tinggi; 3) bahaya ditulis lengkap SPOK atau minimal SP (contoh: 'Tangan terjepit pintu kabin'); 4) pengendalian mengikuti hirarki kontrol bahaya; 5) langkah kerja lengkap dari persiapan hingga housekeeping; 6) langkah kerja spesifik dan detail.",
+   "need": 5,
+   "k": [
+    "Langkah kerja berawalan Me-|awalan me|me",
+    "Bahaya ditulis SPOK/minimal SP|spok|subjek|subyek|predikat",
+    "Risiko tertinggi didahulukan|tertinggi|paling tinggi|didahulukan",
+    "Pengendalian mengikuti hirarki|hirarki",
+    "Lengkap dari persiapan|persiapan",
+    "Sampai housekeeping|housekeeping|perapian|merapikan",
+    "Spesifik & detail|spesifik|detail|rinci"
+   ],
+   "src": ""
+  },
+  {
+   "id": "es224",
+   "m": 7,
+   "q": "Sebutkan potensi bahaya pada pekerjaan menggunakan perancah (scaffolding) dan bagaimana tindakan pencegahannya!",
+   "model": "1) Pekerja jatuh dari perancah → pasang pagar pengaman (guardrail), gunakan full body harness; 2) material/peralatan jatuh → ikat peralatan, rapatkan celah papan lantai, pasang toe board; 3) perancah roboh → inspeksi seluruh komponen sebelum dan sesudah dipasang, beban sesuai kapasitas, ikat perancah ke struktur; 4) pekerja jatuh saat naik → sediakan tangga dan gunakan prinsip 3 titik kontak; 5) orang di bawah terkena benda jatuh → pasang barikade/tali pembatas.",
+   "need": 5,
+   "k": [
+    "Pekerja jatuh dari perancah|jatuh",
+    "Pagar pengaman (guardrail)|pagar|guardrail|railing",
+    "Material/alat jatuh|material jatuh|alat jatuh|kejatuhan",
+    "Ikat alat & rapatkan papan|ikat|rapatkan|toe board|celah",
+    "Perancah roboh|roboh|ambruk|rubuh",
+    "Inspeksi & beban sesuai kapasitas|inspeksi|periksa|kapasitas|beban",
+    "Tangga & 3 titik kontak|tangga|3 titik|tiga titik",
+    "Barikade di bawah perancah|barikade|pembatas|tali",
+    "Full body harness|harness|body harness|sabuk"
+   ],
+   "src": ""
+  },
+  {
+   "id": "es225",
+   "m": 7,
+   "q": "Sebutkan potensi bahaya pada pekerjaan mengangkat beban dengan crane dan bagaimana tindakan pencegahannya!",
+   "model": "1) Orang terkena beban yang mengayun → upayakan titik berat beban tegak lurus dengan hook, gunakan tag line; 2) beban jatuh → rigging dan pengikatan yang benar, sling layak pakai; 3) orang tertimpa beban → dilarang berada di bawah beban, pasang barikade; 4) crane terguling → beban sesuai SWL dan outrigger dipasang pada posisi maksimum di tanah yang stabil; serta operator, rigger, dan signalman harus kompeten.",
+   "need": 5,
+   "k": [
+    "Beban mengayun (swing)|mengayun|swing",
+    "Tag line|tag line|tali kendali",
+    "Beban jatuh|beban jatuh|terjatuh|lepas",
+    "Rigging/pengikatan benar|ikat|rigging|sling",
+    "Orang di bawah beban|di bawah beban|dibawah beban|dilarang berada",
+    "Crane terguling|terguling|terjungkal|roboh",
+    "Sesuai SWL/kapasitas|swl|kapasitas|beban kerja aman",
+    "Outrigger dipasang penuh|outrigger|kaki penopang",
+    "Operator & rigger kompeten / signalman|operator|rigger|signal|aba-aba"
+   ],
+   "src": ""
+  },
+  {
+   "id": "es226",
+   "m": 7,
+   "q": "Sebutkan contoh pekerjaan kritis (berisiko tinggi) di area tambang yang memerlukan pengendalian khusus!",
+   "model": "Contoh pekerjaan kritis: 1) bekerja di ketinggian; 2) bekerja di ruang terbatas; 3) bekerja di dekat air; 4) bekerja dengan panas (pengelasan/pemotongan). Contoh lain: pekerjaan listrik/isolasi energi, pengangkatan beban dengan crane, dan peledakan. Pekerjaan kritis wajib dianalisis dengan JSA dan dilengkapi izin kerja.",
+   "need": 4,
+   "k": [
+    "Bekerja di ketinggian|ketinggian",
+    "Bekerja di ruang terbatas|ruang terbatas|confined",
+    "Bekerja di dekat air|dekat air|air",
+    "Bekerja dengan panas|panas|pengelasan|hot work",
+    "Pekerjaan listrik/isolasi energi|listrik|isolasi",
+    "Pengangkatan beban|pengangkatan|lifting|crane",
+    "Peledakan|peledakan|bahan peledak",
+    "Penggalian|penggalian|galian"
+   ],
+   "src": "POP 2023"
+  }
+ ],
+ "iv": [
+  {
+   "id": "iv227",
+   "m": 1,
+   "q": "Selamat datang di sesi wawancara. Silakan perkenalkan diri Anda secara singkat, jabatan Anda saat ini, dan jelaskan mengapa seorang Pengawas Operasional harus kompeten dalam keselamatan pertambangan.",
+   "model": "Jawaban yang baik menyebut identitas & jabatan, lalu menekankan bahwa pengawas bertanggung jawab kepada KTT/PTL atas keselamatan dan kesehatan bawahannya, menjadi penghubung manajemen–pekerja, dan berperan langsung mencegah kecelakaan sesuai peraturan.",
+   "need": 3,
+   "k": [
+    "Keselamatan/K3|keselamatan|k3|safety",
+    "Bawahan/pekerja|bawahan|anak buah|pekerja|tim|karyawan",
+    "KTT/PTL|ktt|ptl",
+    "Mencegah kecelakaan|kecelakaan|celaka",
+    "Tanggung jawab|tanggung jawab|bertanggung jawab",
+    "Peraturan|peraturan|aturan|kaidah"
+   ],
+   "role": "pembuka"
+  },
+  {
+   "id": "iv228",
+   "m": 0,
+   "q": "Seorang Inspektur Tambang datang tanpa pemberitahuan dan meminta memasuki area kerja Anda. Apa yang Anda lakukan, dan apa saja kewenangan Inspektur Tambang?",
+   "model": "Menerima dan mendampingi IT dengan APD lengkap serta melaporkan ke atasan/KTT. IT berwenang memasuki tempat kegiatan setiap saat, menghentikan sementara sebagian/seluruh kegiatan, dan mengusulkan penghentian tetap kepada KaIT. Perintah IT dicatat di Buku Tambang dan wajib ditindaklanjuti.",
+   "need": 4,
+   "k": [
+    "Memasuki lokasi setiap saat|setiap saat|kapan saja|kapan pun",
+    "Menghentikan sementara kegiatan|menghentikan|penghentian sementara|dihentikan",
+    "Mengusulkan penghentian tetap ke KaIT|kait|penghentian tetap",
+    "Menerima & mendampingi|mendampingi|menerima|mengizinkan|mempersilakan|mengantar",
+    "Melapor ke atasan/KTT|ktt|melapor|lapor|atasan",
+    "Buku Tambang|buku tambang",
+    "Menindaklanjuti temuan|tindak lanjut|menindaklanjuti|perintah"
+   ],
+   "role": ""
+  },
+  {
+   "id": "iv229",
+   "m": 0,
+   "q": "Seorang operator terpeleset di area workshop tambang pada jam kerjanya dan dokter menyatakan ia harus istirahat 2 minggu. Apakah ini kecelakaan tambang? Masuk kategori apa, dan apa yang wajib Anda lakukan?",
+   "model": "Ya, memenuhi 5 kriteria kecelakaan tambang. Karena tidak mampu bekerja >1 hari dan <3 minggu, termasuk cidera ringan. Lakukan P3K, amankan lokasi, segera laporkan, lakukan penyelidikan paling lambat 2×24 jam, cari penyebab langsung & dasar, lalu tetapkan tindakan perbaikan.",
+   "need": 5,
+   "k": [
+    "Ya, kecelakaan tambang|kecelakaan tambang|termasuk kecelakaan|memenuhi kriteria|5 kriteria|lima kriteria",
+    "Cidera ringan|cidera ringan|cedera ringan|ringan",
+    "Pertolongan pertama|p3k|pertolongan|first aid",
+    "Segera melapor|lapor|melaporkan|segera",
+    "Penyelidikan ≤ 2×24 jam|2 x 24|2x24|48 jam|dua kali",
+    "Investigasi penyebab|investigasi|penyelidikan|penyebab",
+    "Tidak mengubah lokasi|mengubah|amankan lokasi|tkp",
+    "Tindakan perbaikan|perbaikan|pencegahan"
+   ],
+   "role": ""
+  },
+  {
+   "id": "iv230",
+   "m": 1,
+   "q": "Atasan meminta Anda mengejar target produksi dan menyuruh agar safety talk serta P2H unit dilewati hari ini. Bagaimana sikap Anda?",
+   "model": "Tetap melaksanakan safety talk dan P2H karena itu bagian wajib prosedur; menjelaskan kepada atasan dengan baik bahwa safety adalah yang utama dan pendukung produksi, dan bahwa unit rusak atau kecelakaan justru menghentikan produksi dan menimbulkan kerugian. Bisa menawarkan pelaksanaan yang lebih singkat dan efisien tanpa mengurangi isi, dan bila tetap dipaksa, melaporkan ke KTT/atasan yang lebih tinggi.",
+   "need": 4,
+   "k": [
+    "Tetap melaksanakan safety talk & P2H|tetap|melaksanakan|tidak melewatkan|wajib",
+    "Safety yang utama|safety yang utama|keselamatan utama|keselamatan nomor satu",
+    "Safety pendukung produksi|pendukung produksi|produktif|produksi",
+    "Menjelaskan risiko kepada atasan|menjelaskan|risiko|bahaya",
+    "Kecelakaan justru menghentikan produksi|terhenti|berhenti|kerugian|biaya",
+    "Efisiensi waktu tanpa mengurangi safety|singkat|efisien|efektif|percepat",
+    "Eskalasi ke KTT/atasan lebih tinggi|ktt|eskalasi|atasan yang lebih tinggi|lapor",
+    "Sesuai peraturan & SOP|peraturan|sop|prosedur|aturan"
+   ],
+   "role": ""
+  },
+  {
+   "id": "iv231",
+   "m": 1,
+   "q": "Anak buah Anda menolak memakai APD karena merasa panas dan menghambat pekerjaan. Bagaimana Anda menyikapinya?",
+   "model": "Menghentikan pekerjaannya dengan aman, menanyakan alasannya, menjelaskan bahaya bila tidak memakai APD, menegaskan bahwa APD wajib sesuai peraturan, mencari solusi (APD yang lebih nyaman/ukuran sesuai), menginstruksikan memakai APD lalu melanjutkan pekerjaan, memberi contoh, dan menerapkan sanksi disiplin bila tetap melanggar.",
+   "need": 4,
+   "k": [
+    "Hentikan pekerjaan sementara|hentikan|menghentikan|stop",
+    "Tanyakan alasannya|tanya|alasan|mengapa|kenapa",
+    "Menjelaskan bahaya & risiko|bahaya|risiko",
+    "Edukasi/coaching|menjelaskan|edukasi|pengertian|coaching|membina|pembinaan",
+    "Wajib sesuai aturan|aturan|peraturan|prosedur|wajib",
+    "Sanksi bila berulang|sanksi|disiplin|peringatan",
+    "Memberi contoh|contoh|teladan",
+    "Mencari APD yang lebih nyaman|alternatif|nyaman|mengganti|ukuran"
+   ],
+   "role": ""
+  },
+  {
+   "id": "iv232",
+   "m": 2,
+   "q": "Anda diminta memimpin safety talk 15 menit besok pagi. Topik apa yang Anda pilih dan bagaimana Anda menyampaikannya?",
+   "model": "Memilih topik yang dikuasai dan relevan (mis. insiden terbaru/bahaya di jalan angkut), membuat agenda, menyiapkan alat bantu (foto, gambar), lalu pembukaan → penyampaian materi → diskusi/tanya jawab → kesimpulan. Setelah itu membuat laporan & daftar hadir serta menindaklanjuti hasilnya.",
+   "need": 5,
+   "k": [
+    "Topik yang relevan|topik",
+    "Kecelakaan/insiden terbaru|kecelakaan|insiden|near miss|kejadian",
+    "Pembukaan|pembukaan|salam|motivasi",
+    "Diskusi/tanya jawab|diskusi|tanya jawab",
+    "Alat bantu/visual|alat bantu|gambar|foto|video|peraga",
+    "Kesimpulan|kesimpulan|rangkuman|penutup",
+    "Daftar hadir/laporan|daftar hadir|absen|laporan|notulen",
+    "Tindak lanjut|tindak lanjut|menindaklanjuti"
+   ],
+   "role": ""
+  },
+  {
+   "id": "iv233",
+   "m": 3,
+   "q": "Dump truck menyerempet light vehicle di jalan hauling dan tidak ada korban. Apa langkah pertama Anda di lokasi dan bagaimana Anda mengumpulkan fakta?",
+   "model": "Kendalikan lokasi (stop lalu lintas, barikade), pastikan tidak ada korban/P3K & emergency call bila perlu, cegah kejadian susulan, lindungi fakta (jangan pindahkan unit kecuali untuk pertolongan), laporkan ke atasan. Kumpulkan fakta dengan 4P (position, people, part, paper) dan 4W+1H: foto, sketsa, wawancara saksi, cek catatan.",
+   "need": 5,
+   "k": [
+    "Amankan/kendalikan lokasi|amankan|pengendalian lokasi|barikade|police line|pembatas|mengamankan",
+    "Cek korban & P3K|p3k|korban|pertolongan",
+    "Emergency call|emergency|darurat",
+    "Cegah kejadian susulan|susulan|lanjutan",
+    "Lindungi fakta|fakta|bukti|tidak mengubah|jangan dipindah",
+    "Foto/sketsa|foto|dokumentasi|sketsa",
+    "Wawancara saksi|saksi|wawancara",
+    "Lapor atasan|lapor|atasan",
+    "Metode 4P/4W+1H|4p|4w|position|people"
+   ],
+   "role": ""
+  },
+  {
+   "id": "iv234",
+   "m": 3,
+   "q": "Menurut Anda, mengapa pekerja sering tidak melaporkan kecelakaan ringan atau near miss, dan bagaimana Anda mengatasinya?",
+   "model": "Alasan: takut record buruk, sanksi disiplin, reputasi, pekerjaan terganggu, tidak paham manfaat. Solusi: bersikap positif, tidak mencari kesalahan, kembangkan kesadaran manfaat laporan, jelaskan teori gunung es, serta bahaya cidera yang tidak dilaporkan (infeksi, agravasi, menjadi kebiasaan).",
+   "need": 3,
+   "k": [
+    "Takut|takut",
+    "Sanksi/record/reputasi|sanksi|disiplin|record|catatan|reputasi",
+    "Bersikap positif|positif",
+    "Edukasi manfaat laporan|kesadaran|manfaat|edukasi|sosialisasi",
+    "Teori gunung es|gunung es|iceberg|piramida",
+    "Tidak mencari kesalahan|bukan mencari kesalahan|tidak mencari kesalahan|tidak menyalahkan",
+    "Akibat tidak lapor (infeksi, kebiasaan)|infeksi|agravasi|kebiasaan|parah"
+   ],
+   "role": ""
+  },
+  {
+   "id": "iv235",
+   "m": 4,
+   "q": "Saat shift malam, Anda melihat seorang operator dump truck beberapa kali menguap dan matanya terlihat sangat mengantuk. Apa tindakan Anda?",
+   "model": "Hentikan operator mengoperasikan unit dan arahkan memarkir unit di tempat aman; periksa kondisinya (fatigue/fit to work); beri istirahat atau tidur singkat dan ganti dengan operator cadangan bila perlu; laporkan dan catat; cari penyebabnya (jam tidur, jadwal shift) untuk pencegahan.",
+   "need": 4,
+   "k": [
+    "Hentikan/jangan izinkan mengoperasikan unit|hentikan|stop|tidak boleh|jangan|tarik",
+    "Parkir unit di tempat aman|parkir|tempat aman",
+    "Istirahat/tidur singkat|istirahat|tidur|power nap",
+    "Cek kondisi fit to work|fit|fatigue|kelelahan|kondisi",
+    "Ganti operator|ganti|pengganti|cadangan",
+    "Lapor atasan & catat|lapor|atasan|catat",
+    "Cari penyebab (jam tidur, jadwal)|penyebab|jam tidur|jadwal|roster|shift"
+   ],
+   "role": ""
+  },
+  {
+   "id": "iv236",
+   "m": 5,
+   "q": "Anda menemukan tumpahan oli dari unit di area tambang. Apa yang Anda lakukan?",
+   "model": "Hentikan sumber tumpahan (matikan unit), lokalisir agar tidak meluas ke drainase/air, bersihkan dengan spill kit/absorben, tanah dan material terkontaminasi dikelola sebagai limbah B3 di TPS, laporkan ke atasan/departemen lingkungan, dan pastikan unit diperbaiki mekanik.",
+   "need": 4,
+   "k": [
+    "Hentikan sumber tumpahan|hentikan|stop|matikan",
+    "Gunakan spill kit/absorben|spill kit|absorbent|absorben|serbuk gergaji|majun|penyerap",
+    "Lokalisir tumpahan|lokalisir|batasi|tanggul|barikade|cegah meluas",
+    "Limbah B3|b3",
+    "Simpan di TPS/wadah|tps|tempat penampung|wadah|drum|dikumpulkan",
+    "Lapor atasan/lingkungan|lapor|atasan|lingkungan",
+    "Perbaiki kebocoran|perbaikan|mekanik|bocor"
+   ],
+   "role": ""
+  },
+  {
+   "id": "iv237",
+   "m": 6,
+   "q": "Bagaimana Anda merencanakan dan melaksanakan inspeksi terencana di area kerja Anda?",
+   "model": "Persiapan: tentukan area/objek kritis & jadwal, siapkan checklist, alat tulis, kamera, alat ukur, standar. Pelaksanaan: siklus memutuskan–berhenti–mengamati–bertindak–melaporkan, amati KTA dan TTA dengan panca indera. Laporan: nomor temuan berurutan, klasifikasi (A/B/C), penyebab dasar, tindakan perbaikan, lalu tindak lanjut & pemantauan.",
+   "need": 5,
+   "k": [
+    "Jadwal|jadwal",
+    "Checklist|checklist|daftar periksa|lembar periksa",
+    "Area/objek kritis|area|lokasi|objek|kritis",
+    "Perlengkapan (kamera, alat ukur)|alat ukur|kamera|alat tulis|perlengkapan",
+    "KTA|kta|kondisi tidak aman",
+    "TTA|tta|tindakan tidak aman",
+    "Klasifikasi temuan|klasifikasi|prioritas|kelas",
+    "Laporan|laporan",
+    "Tindak lanjut|tindak lanjut|perbaikan|koreksi"
+   ],
+   "role": ""
+  },
+  {
+   "id": "iv238",
+   "m": 6,
+   "q": "Saat inspeksi pit, Anda melihat ada bongkahan batu menggantung (overhang) di dinding jenjang tepat di atas area loading excavator. Apa tindakan Anda?",
+   "model": "Ini kondisi tidak aman berisiko tinggi (kelas A). Hentikan pekerjaan di bawahnya, jauhkan orang dan unit dari zona bahaya, pasang barikade/rambu, laporkan ke atasan dan tim geoteknik, lakukan penggugur (scaling) batu dengan metode dan alat yang aman, lalu catat temuan dan pastikan tindak lanjut sebelum loading dilanjutkan.",
+   "need": 4,
+   "k": [
+    "Hentikan pekerjaan di bawahnya|hentikan|stop",
+    "Evakuasi/jauhkan orang & unit|evakuasi|jauhkan|mundur|pindahkan",
+    "Pasang barikade/rambu|barikade|rambu|pembatas|tanda",
+    "Lapor atasan/geoteknik|lapor|atasan|geoteknik|engineer",
+    "Gugurkan/scalling dengan aman|gugurkan|scaling|scalling|dirapikan|diturunkan",
+    "Kondisi tidak aman kelas A|kondisi tidak aman|kta|kelas a|kritis",
+    "Catat temuan & tindak lanjut|catat|laporan|tindak lanjut"
+   ],
+   "role": ""
+  },
+  {
+   "id": "iv239",
+   "m": 6,
+   "q": "Saat inspeksi, beberapa pekerja tiba-tiba membetulkan APD dan mengubah posisi ketika melihat Anda datang. Apa artinya dan apa tindakan Anda?",
+   "model": "Itu termasuk objek pengamatan 'reaksi seseorang' – indikasi sebelumnya terjadi tindakan tidak aman. Tindakan: dekati pekerja, lakukan coaching (bukan mencari kesalahan), cari penyebab dasar, lakukan perbaikan, catat temuan dan tindak lanjuti.",
+   "need": 3,
+   "k": [
+    "Reaksi seseorang|reaksi",
+    "Indikasi TTA sebelumnya|tidak aman|tta|tindakan tidak aman|sebelumnya|kebiasaan",
+    "Pembinaan/coaching|coaching|pembinaan|menjelaskan|diskusi|bicara|menegur",
+    "Tindakan perbaikan|perbaikan|koreksi",
+    "Mencatat temuan|catat|laporan|melaporkan",
+    "Cari penyebab dasar|penyebab dasar|mengapa|kenapa"
+   ],
+   "role": ""
+  },
+  {
+   "id": "iv240",
+   "m": 7,
+   "q": "Seorang mekanik akan memperbaiki belt conveyor yang macet. Apa yang harus Anda pastikan sebelum pekerjaan dimulai?",
+   "model": "Pastikan ada JSA/izin kerja; sumber energi diisolasi dengan Lock Out Tag Out (gembok dan tag pribadi) lalu dilakukan uji coba (try out) untuk memastikan nol energi; mekanik memakai APD sesuai; pahami bahaya terjepit/terlilit bagian berputar; koordinasi dengan operator; setelah selesai, guard dipasang kembali sebelum LOTO dilepas.",
+   "need": 4,
+   "k": [
+    "Isolasi energi/LOTO|loto|lock out|isolasi|gembok",
+    "Pasang tag/tanda peringatan|tag|tanda|label",
+    "Uji coba (try out) nol energi|try out|uji|tes|nol energi|zero energy",
+    "JSA/izin kerja|jsa|izin kerja|permit",
+    "APD sesuai|apd",
+    "Bahaya terjepit/terlilit|terjepit|terlilit|jepit|berputar",
+    "Guard dipasang kembali|guard|pelindung|dipasang kembali",
+    "Komunikasi dengan operator|komunikasi|operator|koordinasi"
+   ],
+   "role": ""
+  },
+  {
+   "id": "iv241",
+   "m": 7,
+   "q": "Kapan JSA perlu dibuat atau ditinjau ulang, dan siapa yang Anda libatkan?",
+   "model": "JSA dibuat/ditinjau untuk pekerjaan baru, pekerjaan berisiko tinggi atau jarang dilakukan, setelah kecelakaan/insiden, dan bila ada perubahan alat/metode. Pengawas melibatkan pekerja yang paling berpengalaman melalui observasi dan diskusi.",
+   "need": 4,
+   "k": [
+    "Pekerjaan/tugas baru|pekerjaan baru|tugas baru|baru",
+    "Pekerjaan jarang/tidak rutin|jarang|tidak rutin|non rutin",
+    "Setelah kecelakaan/insiden|kecelakaan|insiden",
+    "Ada perubahan alat/metode|perubahan|alat baru|metode",
+    "Pekerjaan berisiko tinggi|berisiko tinggi|risiko tinggi|kritis",
+    "Melibatkan pekerja berpengalaman|pekerja|operator|berpengalaman",
+    "Pengawas|pengawas",
+    "Observasi/diskusi|diskusi|observasi"
+   ],
+   "role": ""
+  },
+  {
+   "id": "iv242",
+   "m": 1,
+   "q": "Pertanyaan terakhir. Apa komitmen pribadi Anda sebagai Pengawas Operasional terhadap keselamatan pertambangan dan lingkungan?",
+   "model": "Contoh: menjadi teladan dalam mematuhi peraturan dan SOP, melaksanakan inspeksi dan safety talk rutin, membina dan memotivasi bawahan, menindaklanjuti setiap KTA/TTA, menjaga lingkungan, dan berupaya mencapai zero accident.",
+   "need": 3,
+   "k": [
+    "Keselamatan/K3|keselamatan|safety|k3",
+    "Menjadi contoh/teladan|contoh|teladan",
+    "Mematuhi peraturan & SOP|peraturan|prosedur|sop|aturan",
+    "Inspeksi rutin|inspeksi|pemeriksaan",
+    "Membina bawahan|bawahan|anak buah|tim|pekerja",
+    "Zero accident|zero|nihil|tanpa kecelakaan",
+    "Lingkungan|lingkungan"
+   ],
+   "role": "penutup"
+  }
+ ]
+}

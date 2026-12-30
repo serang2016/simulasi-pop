@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#22333b">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>SIMULASI UJIAN POP</title>
+<style>
+/* Tema: sistem rambu K3 tambang — warna rambu ISO (kuning peringatan, biru wajib, hijau aman, merah larangan),
+   huruf kondens bergaya DIN seperti papan rambu jalan tambang, dan rompi hi-vis. */
+:root{
+  --slate:#22333b; --slate2:#2f4550; --yel:#ffc20e; --yel-d:#d9a200;
+  --conc:#e8eae5; --paper:#fff; --line:#c9cec6; --ink:#1b262c; --mut:#5d6a70;
+  --green:#00843d; --green-l:#e2f2e8; --red:#c8102e; --red-l:#fbe6e9; --blue:#005eb8; --blue-l:#e3eef9;
+  --disp:"Bahnschrift","DIN Alternate","DIN Condensed","Roboto Condensed","sans-serif-condensed","Arial Narrow",system-ui,sans-serif;
+  --body:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;background:var(--conc);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.5}
+button{font:inherit;cursor:pointer;color:inherit}
+:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.app{max-width:640px;margin:0 auto;min-height:100vh;padding-bottom:96px}
+h1,h2,h3,.disp{font-family:var(--disp);font-stretch:condensed;letter-spacing:.01em}
+
+/* --- bar atas + strip hi-vis --- */
+.top{position:sticky;top:0;z-index:20;background:var(--slate);color:#fff;padding:calc(10px + env(safe-area-inset-top)) 16px 10px;display:flex;align-items:center;gap:10px}
+.top:after{content:"";position:absolute;left:0;right:0;bottom:-8px;height:8px;background:linear-gradient(var(--yel) 0 3px,#c7ccd0 3px 5px,var(--yel) 5px 8px)}
+.top .back{background:none;border:0;color:#fff;font-size:24px;line-height:1;padding:4px 10px 4px 0;display:none}
+.top .ttl{flex:1;font-family:var(--disp);font-weight:700;font-size:19px;letter-spacing:.02em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.top .timer{font-family:var(--disp);background:var(--yel);color:var(--slate);font-weight:700;font-size:18px;border-radius:4px;padding:2px 10px;font-variant-numeric:tabular-nums;display:none}
+.top .timer.warn{background:var(--red);color:#fff}
+.screen{display:none;padding:22px 16px 16px}
+.screen.on{display:block}
+
+/* --- hero: denah kontur pit --- */
+.hero{position:relative;background:var(--slate);color:#fff;margin:-22px -16px 18px;padding:30px 20px 26px;overflow:hidden}
+.hero svg{position:absolute;right:-70px;top:-30px;width:330px;height:330px;opacity:.9;pointer-events:none}
+.hero .kicker{font-size:14px;color:#c9d3d8;margin:0 0 6px;position:relative}
+.hero h1{position:relative;margin:0;font-size:56px;line-height:.92;font-weight:700;text-transform:uppercase}
+.hero h1 span{display:block;color:var(--yel)}
+.hero p.lead{position:relative;max-width:30ch;margin:14px 0 0;color:#dfe5e8;font-size:15px}
+.facts{position:relative;display:flex;gap:0;margin-top:20px;border-top:1px solid rgba(255,255,255,.18)}
+.facts div{flex:1;padding:10px 0 0}
+.facts b{display:block;font-family:var(--disp);font-size:26px;line-height:1;color:#fff}
+.facts span{font-size:12px;color:#aebbc1}
+
+/* --- rambu menu --- */
+.signs{display:grid;gap:10px}
+.sign{display:flex;align-items:stretch;width:100%;border:0;padding:0;text-align:left;background:var(--paper);border-radius:6px;overflow:hidden;border:1px solid var(--line)}
+.sign .pict{flex:none;width:76px;display:grid;place-items:center}
+.sign .pict svg{width:44px;height:44px}
+.sign .tx{padding:14px 14px 14px 14px;flex:1}
+.sign b{display:block;font-family:var(--disp);font-size:20px;line-height:1.15;font-weight:700}
+.sign span{display:block;color:var(--mut);font-size:14px;margin-top:2px}
+.sign.blue .pict{background:var(--blue)}.sign.green .pict{background:var(--green)}.sign.yel .pict{background:var(--yel)}.sign.slate .pict{background:var(--slate)}
+.sign.main{border:2px solid var(--slate)}
+.sign.main b{font-size:23px}
+.sign:active{background:#f4f5f2}
+
+.sec-t{font-family:var(--disp);font-size:20px;font-weight:700;margin:26px 2px 10px}
+.mods{list-style:none;margin:0;padding:0;background:var(--paper);border:1px solid var(--line);border-radius:6px}
+.mods li{display:flex;gap:12px;align-items:center;padding:10px 14px;border-top:1px solid var(--conc);font-size:15px}
+.mods li:first-child{border-top:0}
+.num{flex:none;font-family:var(--disp);font-weight:700;width:30px;height:30px;display:grid;place-items:center;background:var(--slate);color:var(--yel);border-radius:4px;font-size:16px}
+
+.card{background:var(--paper);border:1px solid var(--line);border-radius:6px;padding:16px;margin-bottom:14px}
+.card h3{margin:0 0 6px;font-size:21px}
+.mut{color:var(--mut);font-size:14px}
+.btn{display:block;width:100%;border:0;border-radius:6px;padding:14px 16px;font-family:var(--disp);font-weight:700;font-size:19px;letter-spacing:.02em;background:var(--yel);color:var(--slate);margin-top:10px;box-shadow:inset 0 -3px 0 var(--yel-d)}
+.btn.sec{background:var(--paper);box-shadow:none;border:2px solid var(--slate)}
+.btn.dark{background:var(--slate);color:#fff;box-shadow:inset 0 -3px 0 #121d22}
+.btn.ok{background:var(--green);color:#fff;box-shadow:inset 0 -3px 0 #005c2b}
+.btn:disabled{opacity:.4}
+.btn:active{transform:translateY(1px)}
+.row{display:flex;gap:10px}.row>*{flex:1}
+.row .btn{font-size:17px;padding:12px 8px}
+label.f{display:block;font-weight:600;font-size:14px;margin:14px 0 4px}
+input.t,textarea.t{width:100%;border:1.5px solid var(--line);border-radius:6px;padding:12px;font:inherit;background:#fff;color:var(--ink)}
+input.t:focus,textarea.t:focus{outline:none;border-color:var(--slate);box-shadow:0 0 0 3px rgba(255,194,14,.5)}
+textarea.t{min-height:190px;resize:vertical;line-height:1.55}
+
+/* --- tahapan ujian --- */
+.steps{display:flex;margin:0 0 14px;border:2px solid var(--slate);border-radius:6px;overflow:hidden;background:var(--paper)}
+.steps div{flex:1;text-align:center;font-family:var(--disp);font-size:15px;font-weight:700;color:var(--mut);padding:7px 2px;border-left:2px solid var(--slate)}
+.steps div:first-child{border-left:0}
+.steps div.on{background:var(--yel);color:var(--slate)}.steps div.done{background:var(--slate);color:#fff}
+.qhead{display:flex;justify-content:space-between;align-items:center;font-size:14px;color:var(--mut);margin-bottom:10px;gap:8px}
+.qhead b{font-family:var(--disp);font-size:20px;color:var(--ink)}
+.tag{display:inline-block;background:var(--conc);color:var(--slate);border-radius:3px;padding:2px 8px;font-size:12px;font-weight:600;white-space:nowrap}
+.tag.y{background:var(--yel);color:var(--slate)}
+.q{font-size:18px;font-weight:600;line-height:1.45;margin:2px 0 16px}
+.opt{display:flex;gap:12px;align-items:flex-start;width:100%;text-align:left;background:#fff;border:1.5px solid var(--line);border-radius:6px;padding:12px;margin-bottom:9px;font-size:16px}
+.opt .l{flex:none;width:30px;height:30px;border-radius:3px;display:grid;place-items:center;border:2px solid var(--slate);font-family:var(--disp);font-weight:700;font-size:16px}
+.opt.sel{border-color:var(--slate);background:#fffbea;box-shadow:inset 4px 0 0 var(--yel)}.opt.sel .l{background:var(--slate);color:var(--yel)}
+.opt.right{border-color:var(--green);background:var(--green-l)}.opt.right .l{background:var(--green);border-color:var(--green);color:#fff}
+.opt.wrong{border-color:var(--red);background:var(--red-l)}.opt.wrong .l{background:var(--red);border-color:var(--red);color:#fff}
+.flagbtn{background:none;border:0;color:var(--mut);font-size:14px;padding:6px 0;text-decoration:underline;text-underline-offset:3px}
+.flagbtn.on{color:#b45f00;font-weight:700}
+.expl{border-left:4px solid var(--yel);background:#fffbea;padding:10px 12px;border-radius:0 4px 4px 0;font-size:15px;margin-top:8px}
+.nav{position:fixed;left:0;right:0;bottom:0;z-index:15;background:var(--paper);border-top:2px solid var(--slate);padding:10px 16px calc(10px + env(safe-area-inset-bottom))}
+.nav .in{max-width:608px;margin:0 auto;display:flex;gap:10px}
+.nav .btn{margin:0}
+.grid{display:grid;grid-template-columns:repeat(8,1fr);gap:6px;margin-top:8px}
+.grid button{aspect-ratio:1;border:1.5px solid var(--line);border-radius:3px;background:#fff;font-family:var(--disp);font-weight:700;font-size:15px}
+.grid button.a{background:var(--slate);border-color:var(--slate);color:#fff}.grid button.fl{background:#f29400;border-color:#f29400;color:#fff}.grid button.cur{outline:3px solid var(--yel);outline-offset:1px}
+.legend{display:flex;gap:14px;font-size:12px;color:var(--mut);margin-top:10px}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:5px;vertical-align:-1px}
+.prog{height:5px;background:#cfd4cd;border-radius:3px;overflow:hidden;margin-bottom:14px}.prog i{display:block;height:100%;background:var(--slate);transition:width .3s}
+
+/* --- wawancara --- */
+.chat{display:flex;flex-direction:column;gap:10px;margin-bottom:12px}
+.bub{max-width:88%;padding:10px 14px;border-radius:14px;font-size:16px;white-space:pre-wrap}
+.bub.p{background:#fff;border:1px solid var(--line);border-bottom-left-radius:3px}
+.bub.p .who{display:flex;align-items:center;gap:8px;font-size:13px;font-weight:700;color:var(--slate);margin-bottom:4px}
+.bub.p .who:before{content:"";width:22px;height:22px;border-radius:50%;background:var(--yel) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M4 15a8 8 0 0 1 16 0z' fill='%2322333b'/%3E%3Crect x='2' y='14.5' width='20' height='2.6' rx='1' fill='%2322333b'/%3E%3C/svg%3E") center/16px no-repeat}
+.bub.u{align-self:flex-end;background:var(--slate);color:#fff;border-bottom-right-radius:3px}
+.bub.fb{background:#fffbea;border-color:#f0d77a}
+.mic{display:flex;gap:8px;margin-top:8px;flex-wrap:wrap}
+.mic button{flex:1;min-width:30%;border:1.5px solid var(--slate);background:#fff;border-radius:6px;padding:10px 6px;font-weight:700;font-size:14px}
+.mic button.rec{background:var(--red);border-color:var(--red);color:#fff}
+
+/* --- hasil: kartu tag (lock-out tag) --- */
+.ltag{position:relative;margin:6px auto 16px;max-width:340px;background:#fff;border:2px solid var(--slate);border-radius:10px 10px 6px 6px;text-align:center;overflow:hidden}
+.ltag .hd{padding:30px 12px 10px;color:#fff;font-family:var(--disp);font-size:34px;font-weight:700;letter-spacing:.06em}
+.ltag.pass .hd{background:var(--green)}.ltag.fail .hd{background:var(--red)}
+.ltag .hole{position:absolute;top:10px;left:50%;width:20px;height:20px;margin-left:-10px;border-radius:50%;background:var(--conc);border:2px solid var(--slate)}
+.ltag .val{font-family:var(--disp);font-size:88px;font-weight:700;line-height:1;margin:16px 0 2px;color:var(--slate)}
+.ltag .cap{font-size:13px;color:var(--mut)}
+.ltag .who{border-top:1px dashed var(--line);margin-top:14px;padding:12px 14px 14px;font-size:14px}
+.ltag .who b{display:block;font-family:var(--disp);font-size:20px}
+.bars .b{margin:12px 0}.bars .b div{display:flex;justify-content:space-between;font-size:15px;font-weight:600}
+.bars .b .tr{height:9px;background:var(--conc);border-radius:2px;overflow:hidden;margin-top:4px}.bars .b .tr i{display:block;height:100%;background:var(--slate)}
+.bars .b .tr i.lo{background:var(--red)}.bars .b .tr i.hi{background:var(--green)}
+.pill{display:inline-block;font-size:13px;border-radius:3px;padding:2px 8px;margin:3px 4px 3px 0;font-weight:600}
+.pill.y{background:var(--green-l);color:var(--green)}.pill.n{background:var(--conc);color:var(--mut)}
+.tabs{display:flex;margin-bottom:14px;border-bottom:2px solid var(--slate)}
+.tabs button{flex:1;border:0;background:none;padding:10px 4px;font-family:var(--disp);font-weight:700;font-size:17px;color:var(--mut);border-bottom:4px solid transparent;margin-bottom:-2px}
+.tabs button.on{color:var(--slate);border-bottom-color:var(--yel)}
+.sum h4{font-family:var(--disp);margin:20px 0 6px;color:var(--slate);font-size:19px;padding-left:10px;border-left:4px solid var(--yel)}
+.sum h4:first-of-type{margin-top:4px}.sum ul,.sum ol{padding-left:20px;margin:6px 0}.sum li{margin:4px 0;font-size:15px}.sum p{margin:6px 0;font-size:15px}
+details.rv{background:#fff;border:1px solid var(--line);border-radius:6px;margin-bottom:8px}
+details.rv summary{padding:12px 14px;font-weight:600;font-size:15px;list-style:none;display:flex;gap:10px;align-items:flex-start}
+details.rv summary::-webkit-details-marker{display:none}
+details.rv[open] summary{border-bottom:1px solid var(--conc)}
+details.rv .bd{padding:12px 14px 14px;font-size:15px}
+.dot{flex:none;min-width:26px;height:26px;padding:0 4px;border-radius:3px;display:grid;place-items:center;color:#fff;font-family:var(--disp);font-size:14px;font-weight:700}
+.dot.y{background:var(--green)}.dot.n{background:var(--red)}
+canvas#cert{width:100%;height:auto;border:1px solid var(--line);border-radius:4px;background:#fff}
+.info h3{margin:18px 0 6px}.info h3:first-child{margin-top:0}
+.info li{margin:4px 0;font-size:15px}
+.note{background:var(--blue-l);border-left:4px solid var(--blue);padding:10px 12px;font-size:14px;border-radius:0 4px 4px 0}
+.foot{font-size:12px;color:var(--mut);margin-top:22px;text-align:center}
+.modal{position:fixed;inset:0;background:rgba(27,38,44,.6);z-index:50;display:none;align-items:flex-end;justify-content:center}
+.modal.on{display:flex}
+.modal .box{background:#fff;width:100%;max-width:640px;border-top:6px solid var(--yel);padding:20px 18px calc(18px + env(safe-area-inset-bottom));animation:up .18s ease-out}
+@keyframes up{from{transform:translateY(30px);opacity:0}}
+.modal h3{margin:0 0 8px;font-size:23px}
+
+.admrow{display:flex;gap:10px;align-items:flex-start;padding:12px 14px;border-top:1px solid var(--conc)}
+.admrow:first-child{border-top:0}
+.admrow .t{flex:1;font-size:15px}
+.admrow .t small{display:block;color:var(--mut);font-size:12px;margin-top:2px}
+.admrow .act{display:flex;gap:6px;flex:none}
+.mini{border:1.5px solid var(--slate);background:#fff;border-radius:4px;padding:6px 10px;font-size:13px;font-weight:700}
+.mini.del{border-color:var(--red);color:var(--red)}
+.admlist{background:#fff;border:1px solid var(--line);border-radius:6px}
+.filters{display:flex;gap:8px;margin-bottom:10px}
+.filters select,.filters input{flex:1;min-width:0;border:1.5px solid var(--line);border-radius:6px;padding:10px;font:inherit;background:#fff}
+select.t{width:100%;border:1.5px solid var(--line);border-radius:6px;padding:12px;font:inherit;background:#fff}
+.warnbox{background:var(--red-l);border-left:4px solid var(--red);padding:10px 12px;font-size:14px;border-radius:0 4px 4px 0;margin-top:10px}
+.cfg{display:grid;grid-template-columns:1fr 110px;gap:8px 10px;align-items:center;font-size:15px}
+.cfg input{width:100%;border:1.5px solid var(--line);border-radius:6px;padding:9px;font:inherit}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+@media (min-width:600px){.hero h1{font-size:68px}}
+</style>
+</head>
+<body>
+<div class="app">
+  <div class="top"><button class="back" id="backBtn" aria-label="Kembali">‹</button><div class="ttl" id="topTitle">SIMULASI UJIAN POP</div><div class="timer" id="timer" aria-live="off">60:00</div></div>
+
+  <!-- HOME -->
+  <section class="screen on" id="s-home">
+    <div class="hero">
+      <svg viewBox="0 0 300 300" aria-hidden="true"><g fill="none" stroke="#ffc20e" stroke-width="1.6">
+        <path opacity=".22" d="M150 12c80 4 140 50 138 128s-60 148-142 146S10 230 14 146 70 8 150 12z"/>
+        <path opacity=".3" d="M150 40c64 3 112 40 110 102s-48 118-112 116S38 210 41 144 86 37 150 40z"/>
+        <path opacity=".4" d="M150 68c48 2 84 30 82 76s-36 88-84 86-82-34-80-82 34-82 82-80z"/>
+        <path opacity=".55" d="M150 96c32 2 56 20 55 50s-24 58-56 57-54-23-53-54 22-55 54-53z"/>
+        <path opacity=".75" d="M150 124c16 1 28 10 27 25s-12 29-28 28-27-11-26-27 11-27 27-26z"/></g>
+        <circle cx="150" cy="150" r="5" fill="#ffc20e"/></svg>
+      <p class="kicker">Pengawas Operasional Pertama pertambangan minerba</p>
+      <h1>Simulasi<span>Ujian POP</span></h1>
+      <p class="lead">Belajar dan uji kesiapan Anda sebelum mengikuti uji kompetensi POP.</p>
+      <div class="facts" id="facts"></div>
+    </div>
+    <div class="signs">
+      <button class="sign main blue" onclick="goRegister()"><div class="pict"><svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="21" fill="#fff"/><path d="M15 25l6 6 12-14" fill="none" stroke="#005eb8" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div class="tx"><b>Mulai simulasi ujian</b><span>Pilihan ganda, esai, lalu wawancara. Lulus dapat sertifikat.</span></div></button>
+      <button class="sign green" onclick="go('learn')"><div class="pict"><svg viewBox="0 0 48 48"><rect x="4" y="4" width="40" height="40" rx="3" fill="#fff"/><path d="M12 14h10c2 0 2 1 2 3v19c0-2-1-3-3-3h-9zM36 14H26c-2 0-2 1-2 3v19c0-2 1-3 3-3h9z" fill="#00843d"/></svg></div><div class="tx"><b>Belajar per modul</b><span>Ringkasan materi dan latihan soal dengan pembahasan</span></div></button>
+      <button class="sign slate" onclick="openPOP2023()"><div class="pict"><svg viewBox="0 0 48 48"><rect x="8" y="5" width="32" height="38" rx="3" fill="#ffc20e"/><path d="M15 15h18M15 22h18M15 29h11" stroke="#22333b" stroke-width="3.5" stroke-linecap="round"/></svg></div><div class="tx"><b>Latihan esai ujian POP 2023</b><span id="p23Count">Soal esai asli beserta contoh jawabannya</span></div></button>
+      <button class="sign yel" onclick="go('info')"><div class="pict"><svg viewBox="0 0 48 48"><path d="M24 4L45 42H3z" fill="#22333b"/><path d="M24 10l16 29H8z" fill="#ffc20e"/><rect x="22" y="18" width="4" height="12" rx="1.5" fill="#22333b"/><circle cx="24" cy="34.5" r="2.4" fill="#22333b"/></svg></div><div class="tx"><b>Ketentuan ujian</b><span>Struktur soal, bobot nilai, dan syarat lulus</span></div></button>
+    </div>
+    <h2 class="sec-t">Materi yang diujikan</h2>
+    <ul class="mods" id="modList"></ul>
+    <p class="foot">Aplikasi latihan. Bukan pengganti uji kompetensi resmi.<br><button class="flagbtn" style="margin-top:6px" onclick="openAdmin()">Masuk sebagai admin</button></p>
+  </section>
+
+  <section class="screen" id="s-info"><div class="card info" id="infoBox"></div></section>
+
+  <!-- REGISTER -->
+  <section class="screen" id="s-reg">
+    <div class="card">
+      <h3>Data peserta</h3>
+      <p class="mut" style="margin:0">Nama dicetak di sertifikat, jadi tulis dengan benar.</p>
+      <label class="f" for="nm">Nama lengkap</label>
+      <input class="t" id="nm" maxlength="60" placeholder="Contoh: Budi Santoso" autocomplete="name" required>
+      <div class="mut" id="nmErr" style="color:var(--red);display:none;margin-top:4px">Isi nama lengkap minimal 3 huruf.</div>
+      <label class="f" for="co">Perusahaan / instansi <span class="mut">(opsional)</span></label>
+      <input class="t" id="co" maxlength="70">
+      <label class="f" for="jb">Jabatan <span class="mut">(opsional)</span></label>
+      <input class="t" id="jb" maxlength="50" placeholder="Contoh: Foreman Produksi">
+    </div>
+    <div class="card" id="briefBox"></div>
+    <button class="btn" onclick="startExam()">Mulai ujian</button>
+  </section>
+
+  <section class="screen" id="s-pg">
+    <div class="steps"><div class="on">1 PG</div><div>2 Esai</div><div>3 Wawancara</div></div>
+    <div class="prog"><i id="pgProg"></i></div>
+    <div class="card" id="pgCard"></div>
+    <div class="card"><div class="qhead"><span>Lompat ke soal</span><span id="pgAns"></span></div><div class="grid" id="pgGrid"></div>
+      <div class="legend"><span><i style="background:var(--slate)"></i>Dijawab</span><span><i style="background:#f29400"></i>Ragu-ragu</span><span><i style="border:1.5px solid var(--line)"></i>Belum</span></div></div>
+  </section>
+
+  <section class="screen" id="s-es">
+    <div class="steps"><div class="done">1 PG ✓</div><div class="on">2 Esai</div><div>3 Wawancara</div></div>
+    <div class="prog"><i id="esProg"></i></div>
+    <div class="card" id="esCard"></div>
+  </section>
+
+  <section class="screen" id="s-iv">
+    <div class="steps"><div class="done">1 PG ✓</div><div class="done">2 Esai ✓</div><div class="on">3 Wawancara</div></div>
+    <div class="chat" id="chat" aria-live="polite"></div>
+    <div class="card" id="ivInput"></div>
+  </section>
+
+  <section class="screen" id="s-res">
+    <div id="resTop"></div>
+    <div id="resActions" style="margin-bottom:14px"></div>
+    <div class="card bars" id="resBars"></div>
+    <h2 class="sec-t">Pembahasan</h2>
+    <div class="tabs" id="rvTabs"><button class="on" data-t="pg">Pilihan ganda</button><button data-t="es">Esai</button><button data-t="iv">Wawancara</button></div>
+    <div id="rvBody"></div>
+  </section>
+
+  <section class="screen" id="s-cert">
+    <canvas id="cert" width="1754" height="1240"></canvas>
+    <button class="btn" onclick="downloadCert()">Unduh sertifikat (PNG)</button>
+    <button class="btn sec" id="shareBtn" onclick="shareCert()" style="display:none">Bagikan sertifikat</button>
+    <button class="btn sec" onclick="go('res')">Kembali ke hasil</button>
+  </section>
+
+  <section class="screen" id="s-learn">
+    <p class="mut" style="margin:0 2px 12px">Pilih modul untuk membaca ringkasan dan berlatih soal.</p>
+    <div class="signs" id="learnList"></div>
+  </section>
+
+  <section class="screen" id="s-mod">
+    <div class="tabs" id="modTabs"><button class="on" data-t="sum">Ringkasan</button><button data-t="quiz">Latihan PG</button><button data-t="es">Latihan esai</button></div>
+    <div id="modBody"></div>
+  </section>
+
+  <section class="screen" id="s-p23"><div id="p23Body"></div></section>
+
+  <!-- ADMIN -->
+  <section class="screen" id="s-admin">
+    <div class="card" id="admBanner" style="display:none;border-left:5px solid var(--yel)"></div>
+    <div class="tabs" id="admTabs"><button class="on" data-t="pg">PG</button><button data-t="esai">Esai</button><button data-t="iv">Wawancara</button><button data-t="set">Simpan & atur</button></div>
+    <div id="admBody"></div>
+  </section>
+  <section class="screen" id="s-admform"><div id="admForm"></div></section>
+</div>
+
+<div class="nav" id="nav" style="display:none"><div class="in" id="navIn"></div></div>
+<div class="modal" id="modal" role="dialog" aria-modal="true"><div class="box" id="modalBox"></div></div>
+
+<script>
+/*DATA*/
+</script>
+<script>
+/*APP*/
+</script>
+</body>
+</html>
